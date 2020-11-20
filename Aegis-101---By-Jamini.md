@@ -49,28 +49,38 @@ Located across from Medical in section two and from the same company as the medi
 
 Science is permitted to have illegal technology in their labs with approval from the CSO.
 
-###The Free Trade Union
+### The Free Trade Union
 
-Located in section three, the Free Trade Union can either be your best asset or your worst nightmare. The FTU controls all export and import of goods, all recycling, mineral refining, manufacturing, and they own all but a handful of vendors on the ship, and have members who's martial capability are second only to Aegis. Keep the Union happy and you have a department of men and women who are more than happy to provide you with a glut of high-quality munitions, weapons, tools, and backup at a moment's notice. An unhappy union is a large, volatile, well-armed militia.
+Located in section three, the Free Trade Union can either be your best asset or your worst nightmare. The FTU controls all export and import of goods, all recycling, mineral refining, manufacturing, and they own all but a handful of vendors on the ship, and have members who's martial capability are second only to Aegis. Keep the Union happy and you have a department of men and women who are more than happy to provide you with a glut of high-quality munitions, weapons, tools, and backup at a moment's notice. An unhappy union is a large mob of angry, heavily armed men and women who can match you blow for blow in a fistfight.
 
 Cargo is permitted to have lethal rounds and contraband weaponry within cargo bay. Check with the merchant if something seems shifty. While the Random Wave radio breaks some regulations regarding communication espionage, it is grandfathered in and permitted for cargo to possess as part of the Merchants contract. Don't go stealing artifacts from other departments!
 
-###The Club
+### The Club
 
 Located across from Cargo The Club is a source of rest, food, and entertainment. Clubbies can be anyone (even off-duty operatives!), and generally run the gamut of personalities and capabilities. Generally they are some of the people that are to be kept safe from harm. The Club are the only staff directly hired by the CEV Nothern Light, and are the only direct reports to the First Officer (except Deckhands)
 
 The Club Manager is not command, but still has authority in the club itself as well as the ear of the Captain and First Officer. Try and be respectful. Getting Aegis banned from the Club makes everyone unhappy.
 
-###The Church
+### The Church
 
 Located behind the Club, the Church are honored guests on the CEV Northern Light. They provide spiritual guidance, food production, and cleaning services to the ship. They provide biomass for the medical cloner, as well as a number of other organic items such as holsters and soap. Their custodians are also, generally, capable combatants.
 
 The Church has the exclusive right to provide asylum to anyone they see fit. If you ignore this right, you are breaking your contract and can get Aegis in serious trouble.
 
-###Einstein Engineering
+### Einstein Engineering
 
 Located on the aft end of the ship, Engineering provides power, air, shielding, and repair services to the rest of the crew. By nature of their job engineers tend to be less common and more spread out than other roles. Engineers are specialists at bypassing security systems. If you need into an area, getting their help can be invaluable.
 
 Engineers are permitted to modify their own department and maintenance as they see fit, as long as they don't interfere with normal operations.
 
 ## What do we protect against?
+
+### Xenobiological and Mechanical Threats
+
+Spiders, roaches, carp, combat drones, space bears,space bats, blobs, and hiveminds are just some of threats that you will run into. The ship is dangerous, and your most common responsibility is eliminating infestations that threaten the welfare of your fellow crewmen.
+
+Thankfully you don't need to do this alone. Most of the crew are not only capable, but happy to lend a hand or gun. Hunting is a common pastime on the ship, and a great way to bond with the rest of the crew!
+
+### Insurgents
+
+The CEV Northern Light is a valuable, highly anomalous ship. A number of different factions are interested in any information, 
