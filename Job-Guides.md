@@ -1,8 +1,6 @@
-# Job Guides
-
 ## CEV Northern Light Command
 ## Cobalt Aegis Security
-[Aegis 101]
+[[Aegis 101 - By Jamini]]
 ## Einstein Engineering
 ## Free trade Union
 ## Nanotrasen Medical Division
