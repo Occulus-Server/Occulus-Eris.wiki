@@ -63,7 +63,7 @@ The Club Manager is not command, but still has authority in the club itself as w
 
 ### The Church
 
-Located behind the Club, the Church are honored guests on the CEV Northern Light. They provide spiritual guidance, food production, and cleaning services to the ship. They provide biomass for the medical cloner, as well as a number of other organic items such as holsters and soap. Their custodians are also, generally, capable combatants.
+Located behind the Club, the Church are honored guests on the CEV Northern Light. They provide spiritual guidance, food production, and cleaning services to the ship. They provide biomass for the medical cloner as well as possessing their own form of reviving the dead. Their custodians are generally also quite capable combatants.
 
 The Church has the exclusive right to provide asylum to anyone they see fit. If you ignore this right, you are breaking your contract and can get Aegis in serious trouble.
 
@@ -81,6 +81,32 @@ Spiders, roaches, carp, combat drones, space bears,space bats, blobs, and hivemi
 
 Thankfully you don't need to do this alone. Most of the crew are not only capable, but happy to lend a hand or gun. Hunting is a common pastime on the ship, and a great way to bond with the rest of the crew!
 
+Unknown xenobiological threats should be contained and brought to research if at all possible. Destruction should be a last resort. Knowledge is power.
+
 ### Insurgents
 
-The CEV Northern Light is a valuable, highly anomalous ship. A number of different factions are interested in any information, 
+The CEV Northern Light is a valuable, highly anomalous ship. A number of different factions are interested in any information, leverage, or items they can pry out of the ship or her crew. While you absolutely should form friendships and camaraderie with the crew, keep your eyes out for suspicious behavior. Everyone makes mistakes, and our enemies are willing to exploit every opportunity to gain an advantage against us.
+
+If you identify and capture an insurgent it should be high priority to interrogate them to find out who sent them and why. Reviving deceased prisoners is not only permitted, but highly encouraged as the information gained from an insurgent helps us improve our own defenses in the future. 
+
+Annihilation (the act of destroying a soulcrypt or cruciform) is an absolute last resort, when all other avenues of containment fail.
+
+### Excelsior
+
+While many consider them little more than a rumor or ghost story, Excelsior is very real. As Aegis you are aware of their existence, and can identify their armor and equipment. Excelsior is, outright, a terrorist organization should be treated as such. Any excelsior equipment is to be turned over to command staff or destroyed, and the person possessing it questioned. Known Excelsior members are to be captured if at all possible and turned over to medical under guard for recovery and psychiatric treatment. Killed Excelsior members are to be cloned or revived if at all possible, as they do not have a choice in the actions undertaken while subverted.
+
+### Mercenaries
+
+More than a few factions after the CEV Northern Light have deep pocketbooks. Any ship approaching the Northern Light should be treated with suspicion at minimum, and outright hostility if hails are ignored. Most mercenary groups are amoral, heavily armed, and dangerous. In the event that the ship is boarded outside hostiles, all crew are expected to assist in any way possible in repelling the borders.
+
+While often not possible, captive mercenaries are valuable as both sources of information and hostages for negotiation. Use your discretion when dealing with external threats.
+
+### Hostile Warships
+
+Very, very occasionally the CEV Northern Light may come under attack by warships. Your first priority when going against such a dangerous foe is to escape. If escaping with the ship is not possible, the evacuation and self-destruction of the CEV Northern Light is the preferred course of action. Do not allow the ship to fall in the hands of an outside organzation.
+
+### X-Factor Threats
+
+Also known as Exurgent Threats. These are entities, organizations, or individuals that pose a threat to all of known sapient life. While we don't expect you to run afoul of them, this is one category of threat that is bigger than all of us.
+
+Nothing is sacred when stopping an X-Factor. Your life, the lives of the crew, the ship, a planet, or even a whole system are be forfeit  to destroy or contain Exurgent threats. Failure is not an option.
