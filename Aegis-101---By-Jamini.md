@@ -110,3 +110,9 @@ Very, very occasionally the CEV Northern Light may come under attack by warships
 Also known as Exurgent Threats. These are entities, organizations, or individuals that pose a threat to all of known sapient life. While we don't expect you to run afoul of them, this is one category of threat that is bigger than all of us.
 
 Nothing is sacred when stopping an X-Factor. Your life, the lives of the crew, the ship, a planet, or even a whole system are be forfeit  to destroy or contain Exurgent threats. Failure is not an option.
+
+## Closing
+
+While I understand that this guide is light on specifics, I hope that reading it will help you in your quest to protect the good men and women aboard the CEV Northern Light. Good luck, Operative, you will certainly need it.
+
+And Happy Hunting.
