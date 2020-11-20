@@ -37,8 +37,40 @@ Learning about each department, and what they do, is vital to success
 
 Every member of command, including your own commander, are more than just heads of various departments. They are part owner of the ship, having bought or been given shares in the CEV Nothern Light. Every one of them, even the Merchant and Preacher, can take the role of acting captain if the need arises, and their requests should not be ignored lightly.
 
-### 
-### 
-### 
+### Medical
+
+Located in section two, Medical staff are the people charged with keeping you and the rest of the crew healthy and well. In the event of death, they also are generally the first group to bring you back. (Assuming you have a soulcrypt) While Aegis has an internal specialist, remember his capabilities are limited compared to that of a full doctor and most doctors can provide a number of medicines and stimulants that are not available internally. Keep medical close, and keep them protected. They are some of the most fragile members of the crew.
+
+It is worth noting that certain restricted stimulants, such as Turbo, Boxer, Violence Ultra, and Menace, are permissible to have in the chemistry lab or with approval from the CMO.
+
+### Science
+
+Located across from Medical in section two and from the same company as the medical team, the Science team are the backers of this expedition and the providers of improved tools and upgrades. While sometimes a bit closed off compared to their medical counterparts, Scientists and Roboticists are the people who can improve you and your tools to a level that you just don't see elsewhere... and an unhappy scientist can be your worst nightmare if provoked.
+
+Science is permitted to have illegal technology in their labs with approval from the CSO.
+
+###The Free Trade Union
+
+Located in section three, the Free Trade Union can either be your best asset or your worst nightmare. The FTU controls all export and import of goods, all recycling, mineral refining, manufacturing, and they own all but a handful of vendors on the ship, and have members who's martial capability are second only to Aegis. Keep the Union happy and you have a department of men and women who are more than happy to provide you with a glut of high-quality munitions, weapons, tools, and backup at a moment's notice. An unhappy union is a large, volatile, well-armed militia.
+
+Cargo is permitted to have lethal rounds and contraband weaponry within cargo bay. Check with the merchant if something seems shifty. While the Random Wave radio breaks some regulations regarding communication espionage, it is grandfathered in and permitted for cargo to possess as part of the Merchants contract. Don't go stealing artifacts from other departments!
+
+###The Club
+
+Located across from Cargo The Club is a source of rest, food, and entertainment. Clubbies can be anyone (even off-duty operatives!), and generally run the gamut of personalities and capabilities. Generally they are some of the people that are to be kept safe from harm. The Club are the only staff directly hired by the CEV Nothern Light, and are the only direct reports to the First Officer (except Deckhands)
+
+The Club Manager is not command, but still has authority in the club itself as well as the ear of the Captain and First Officer. Try and be respectful. Getting Aegis banned from the Club makes everyone unhappy.
+
+###The Church
+
+Located behind the Club, the Church are honored guests on the CEV Northern Light. They provide spiritual guidance, food production, and cleaning services to the ship. They provide biomass for the medical cloner, as well as a number of other organic items such as holsters and soap. Their custodians are also, generally, capable combatants.
+
+The Church has the exclusive right to provide asylum to anyone they see fit. If you ignore this right, you are breaking your contract and can get Aegis in serious trouble.
+
+###Einstein Engineering
+
+Located on the aft end of the ship, Engineering provides power, air, shielding, and repair services to the rest of the crew. By nature of their job engineers tend to be less common and more spread out than other roles. Engineers are specialists at bypassing security systems. If you need into an area, getting their help can be invaluable.
+
+Engineers are permitted to modify their own department and maintenance as they see fit, as long as they don't interfere with normal operations.
 
 ## What do we protect against?
