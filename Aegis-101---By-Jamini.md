@@ -13,4 +13,8 @@ To define what members of Aegis **are**, let's start with what they are not.
 
 Aegis is not:
 
-![](https://imgur.com/pB0cuZm)
+![](https://i.imgur.com/pB0cuZm.png)
+
+But rather, Aegis is:
+
+![](https://media.moddb.com/cache/images/mods/1/8/7379/thumb_620x2000/securityguard.png)
