@@ -42,3 +42,6 @@ The Blob starts it's 'life' as a spore that requires a mostly sterile environmen
 
 ### Nanophage Strains: 
 Also known as 'The Hivemind' to some, this exsurgent threat shows itself from time to time and has only been seen aboard the Northern Light. Typically it forms a central core before replicating itself to cover ground and subvert complex machinery. Thankfully while EMP weaponry is effective against it, how prolific it is and it's underlying intelligence make it difficult, if not impossible to wipe out completely.
+
+## Threats Command know about
+These are threats roughly only command does, or should only know about. While word spreads, just like the true nature of the ship; not all information is available to everyone and command staff are encouraged to keep stuff like this under their hats. While Aegis would be briefed about these things lightly, the exact nature of this is above their paygrade.
