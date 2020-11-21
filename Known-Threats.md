@@ -46,19 +46,19 @@ Also known as 'The Hivemind' to some, this exsurgent threat shows itself from ti
 ## Threats Command know about
 These are threats roughly only command does, or should only know about. While word spreads, just like the true nature of the ship; not all information is available to everyone and command staff are encouraged to keep stuff like this under their hats. While Aegis would be briefed about these things lightly, the exact nature of this is above their paygrade.
 
-## Major Governments: 
+### Major Governments: 
 Solgov, the Skrellian Fleets, and the Unathi Dominion very much would want to get their hands on the Northern Light. It's a scientific discovery of the century and what secrets it holds would secure a massive advantage in the political sphere. That or should be destroyed for the safety of the galaxy. Neither of these things can allowed happen.
 
-## Independent Groups: 
+### Independent Groups: 
 Mercenary companies, intelligence agencies, terrorist groups, and other corporations. The Northern light to them is the biggest jackpot if it can be reached and hijacked. Most likely sold off to the highest bidder.
 
-## Subverted Actors: 
+### Subverted Actors: 
 Not everyone aboard is completely loyal. Everyone can be bought, flipped, exploited or convinced. Every dirty trick in Tradecraft is there and who command can completely trust doesn't extend far beyond eachother.
 
-## The Syndicate: 
+### The Syndicate: 
 The Syndicate, despite it's name is not a group, or a person. Rather it's an information network given a cute in-house name by intelligence communities, or people who can access it's services. Information, guns, tech, mercenaries. Someone knows someone who has these things. When an intelligence agent has to explain their operational budget as 'Syndicate costs' the implication speaks for itself.
 
-## Excelsior: 
+### Excelsior: 
 Excelsior is a fable told to new ship hands in the outer arm to scare them as a rite of passage. The fable that a cult of post-communists can be anyone, anywhere and ready to strike - it's also completely true.
 
 Excelsior began as the ultimate end-goal of an isolated commune in the rural Orion arm, where not only property was abolished, but also the self. Utilizing dangerous mind-altering implants that enforce a communication network hivemind, Excelsior's MO is to implant agents aboard vessels and outposts in attempts to slowly subvert or steal raw resources from them. 
