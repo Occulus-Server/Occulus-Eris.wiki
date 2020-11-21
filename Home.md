@@ -1,4 +1,4 @@
-Welcome to the Occulus-Eris wiki!
+# Welcome to the Occulus-Eris wiki!
 
 [[Job Guides]]<br>
 [[Setting Information]]<br>
