@@ -15,6 +15,8 @@ However Nanotrasen had already sold the ship to a board made up of other compani
 However this has armed the more malicious side of humanity as well. Weapons have become more and more lethal with armor and protection technology struggling to keep up. Surveillance and social networking has become easier, leading to a decline of privacy. Not to mention as the universe relies more and more on advanced computer networks, it’s turned cyber security from a once-neglected asset. To the most vital concern of almost any group or body. 
 
 In short, welcome to the future, it’s bright. It’s intimidating and even in four hundred years it’s a scary place no one will know where it leads. Enjoy your stay.
+***
+
 
 ## The Northern Light's Departments
 
