@@ -1,10 +1,17 @@
 ## CEV Northern Light Command
+[[Command SOP]]
 ## Cobalt Aegis Security
-[[Aegis 101 - By Jamini]]
+[[Aegis 101 - By Jamini]]<br>
+[[Cobalt Aegis SOP]]
 ## Einstein Engineering
+[[Engineering SOP]]
 ## Free trade Union
+[[FTU SOP]]
 ## Nanotrasen Medical Division
+[[Medical SOP]]
 ## Nanotrasen Science Division
+[[R&D SOP]]
 ## The Church of the Mekhane
 ## The Club
 ## Other
+[[General Crew SOP]]
