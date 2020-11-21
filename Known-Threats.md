@@ -2,5 +2,43 @@ Not everything in Nullspace is nice, nor is everything in secure space. Here's w
 
 ***
 ## Threats to the Galaxy
+### Terrorism:
+ The act of political violence against states, species or ethnicities isn't new and is in the playbook of almost every sapient species. However now what terrorists can employ to send home their ideals through violence and fear has grown. Weapons of mass destruction, chemical weapons, biological weapons, nanophage weapons and infotech attacks are all possibilities and rarely have been employed successfully, still the threat of it always lingers to the suitably paranoid.
+
+### Hostile Xenolife:
+ Not every alien lifeform discovered is always sapient - or safe. Every so often colonists or explorers find wildlife that's so dangerous it needs outright avoided or contained. Parasites that can infest and puppet bodies, or hijack minds. Bacteria that causes rapid necrosis, molds that rapidly grow when exposed to radiation or energy. Things in general that have survived such hostile conditions and adapted to fit the hell they live in.
+
+### Nanotechnology: 
+Defined as technology that operates on the nanometre scale. Nanotechnology is a relatively new field with promising futures in fabrication, medicine and day to day living, however it's ability to be weaponized shows in equal measure. The threat of wide spread nanoviruses, or self-replicating nanoswarms is a well-founded fear that might very well exist already in some madman's lab.
+
+### Infothreats:
+ Gone are the memes of a pasty nerd in a hoodie muttering 'I'm in' as with a single line of code the entire world net crashes. Infotech breaches and security are one of the most common threats to states and private companies and citizens today. Entire budgets go to securing networks and devices all year with the threat posed at just how network reliant everything has become, as have the tools to get past these security practices.
+
+### Biological Threats:
+ Biological threats differ from xenolife threats in the idea that they're always bacteria or viruses, and artificially made. The threat of super-plagues has happened before in history and always come with concerning death tolls before being countered. However like all microscopic life these things can linger and mutate.
+
+### Weapons of Mass Destruction:
+ Nuclear weapons aren't new, infact they've been considered a milestone in a sapient species' progress to the space age. However the fissile explosive is an antique compared to what exists today. Anti-matter warheads are much more common and destructive, however very difficult and expensive to build. A more reasonable threat that can be employed by militaries are both mass-driver payloads and neutrino bombs. Mass driver payloads are large objects of mass shot through space with obscene force that only grows as it travels through vacuum. Yet when the first law of physics comes into play when it reaches another mass. The discharge of kinetic energy can level cities. 
+
+Neutron bombs are a misnomer, they don't explode at all. Rather they emit lethal doses of neutron rays that penetrate almost any surface not dense enough. A weapon employed if one wants to keep structures standing, but unoccupied.
+
+### Forking Threats: 
+As long as information has existed, it can be copied. Now that the sapient mind can be stored as information the threat of it being copied has become a tangible fear. Almost immediately after the Cerebral Bus Interface, I.E. [[Soulcrypt]] was approved for medical use, laws all across major powers that forbid making copies of any individual went into effect. No reported cases of this have happened so far, but how long before even that taboo is broken?
 
 ## Threats to the Northern Light
+### The Pests: 
+Roaches, Spiders, and worse. Massively-sized mutated bugs are not a natural thing and pose a threat to any unarmed crew in large numbers, which they come in. Make sure to keep a weapon on you in dark places of the ship and know when to run. While the bugs themselves are an anomaly unique to the Northern Light - it's a concern that the pests find a foothold a waystations and ports the ship visits.
+
+### Pirates: 
+So long there's been long distance transport, piracy has existed. Nullspace is the perfect place for pirates to hide out and prey on other ships. Pirates are cunning and brutal so - so make sure to return that in kind.
+
+### Unknown Xenolife: 
+Out in Nullspace, stars know what kind of creatures exist. While they're a gold mine of research potential, just what they can do is a dangerous gamble, especially so far from any help.
+
+### "The Blob": 
+Officially known as Xenophage Glomerorum Fungus, this rapidly growing fungi is a primary hazard to space ships and outposts and is a documented exsurgent threat. It's unclear just where this 'creature' came from but it's first sighting dates back roughly ten years ago. 
+
+The Blob starts it's 'life' as a spore that requires a mostly sterile environment(Why ships are so prone to them) and an ideally nitrogen-heavy environment. From there it will rapidly grow and consume almost any matter to advance into an incubation stage. At it's completion the mass of it will burst and spread spores in every direction, repeating the cycle. Self destructs have been employed by past victims of this lifeform before to prevent it's spread.
+
+### Nanophage Strains: 
+Also known as 'The Hivemind' to some, this exsurgent threat shows itself from time to time and has only been seen aboard the Northern Light. Typically it forms a central core before replicating itself to cover ground and subvert complex machinery. Thankfully while EMP weaponry is effective against it, how prolific it is and it's underlying intelligence make it difficult, if not impossible to wipe out completely.
