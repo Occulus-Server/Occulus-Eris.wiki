@@ -1,3 +1,5 @@
+All of the information about the Occulus server's setting, in one easy place.
+
 [[The Basics]]<br>
 [[The Ship]]<br>
 [[The State of the Galaxy]]<br>
