@@ -36,4 +36,14 @@ Stop to give thought into just who your character is, their name, why and their 
 ***
 ## As an Antagonist
 
-### WIP
+### Antagonist does not mean 'evil guy':
+_"opponent, competitor, villain, enemy, rival," which is derived from anti- ("against") and agonizesthai ("to contend for a prize")._ Antagonists are still characters(for the most part) but just working against the crew's interest. Often times it will resort to violence but the why's of that violence matter the most. No one is the villain in their own story.
+
+### The round does not hinge upon you:
+Like it's stated up above, antagonists are not the main focus of the server, nor should you feel responsible for making the round fun for everyone. Do what's fun for both you and the crew and what you think makes a good story.
+
+### Before you turn on antag roles, think why your character would be an antagonist:
+Some antagonists are easier than others for backgrounds, Excelsior are mind-controlled radical collectivists and Carrions are body puppets, however antagonists like Tratior or Mercenary are willing antagonists. Take some time during normal play to think about why your character made the choice to work against the crew's interest and why it would be interesting for them to learn.
+
+### There's no shame in not playing an antagonist:
+It's not for everyone, and you always don't have a fresh idea. Don't feel like not playing antagonist is boring the round. We much rather have an engaged, thought-out antagonist player than someone who just got designated bad guy.
