@@ -35,6 +35,9 @@ So long there's been long distance transport, piracy has existed. Nullspace is t
 ### Unknown Xenolife: 
 Out in Nullspace, stars know what kind of creatures exist. While they're a gold mine of research potential, just what they can do is a dangerous gamble, especially so far from any help.
 
+### "Space Carp":
+ Designated Xenofauna piscari ad vacui. Stories of Space Carp were mostly just myth that sprung up around after the first Bluespace gates saw use. However as more and more mining barges and cargo haulers reported stories of four-eyed, purple fish that swam through space itself an official investigation by Solgov was launched. Currently not much is known about these 'carp' aside from their photosynthetic-like properties and extreme aggression. They do however seem to have a sense or organ for magnetic fields that allows them to avoid planetary bodies or outposts.
+
 ### "The Blob": 
 Officially known as Xenophage Glomerorum Fungus, this rapidly growing fungi is a primary hazard to space ships and outposts and is a documented exsurgent threat. It's unclear just where this 'creature' came from but it's first sighting dates back roughly ten years ago. 
 
