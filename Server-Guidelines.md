@@ -14,7 +14,7 @@ While not hard rules, these are more guiding principles and playstyles for the i
  Being round-based, SS13 works best in my opinion when it's more like a television episode than a novel or long film. The events of the ship are self-contained but have impacts on future episodes and character interactions. Yet not everything from a round is canon. there's no hard and fast rule on that sort of thing and it's more of an art and skill than a science. If you're ever lost on how to remember a round feel free to ask a staff member, or better yet - ask other players.
 
 ### It's 400 years in the future:
- four hundred years is a long time and history is hard to remember. While we're all speaking modern English through the lens that's 'Galactic common', so much has changed that the events and culture you're reading this in is long gone and forgotten. Making references to modern day or the recent century is in poor taste and just looks lazy. If you have to make up modern events or pop culture on the fly to fit a dialogue you're fully encouraged to do so. Improvisation is an art like any other and the more you do it the more proficient you'll be.
+ Four hundred years is a long time and history is hard to remember. While we're all speaking modern English through the lens that's 'Galactic common', so much has changed that the events and culture you're reading this in is long gone and forgotten. Making references to modern day or the recent century is in poor taste and just looks lazy. If you have to make up modern events or pop culture on the fly to fit a dialogue you're fully encouraged to do so. Improvisation is an art like any other and the more you do it the more proficient you'll be.
 
 ***
 
