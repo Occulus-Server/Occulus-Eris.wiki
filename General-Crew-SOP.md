@@ -1,5 +1,5 @@
 ## Welcome aboard
-and thank you for choosing the CEV Northern Light to dedicate your skills and passion to in our effort to explore where no being has before. Please take a few minutes to read this document and our attached [[Regulations]] to make your stay as comfortable and safe as possible. In this document we'll go over your rights and liberties and responsiblities as a crew aboard the Northern Light.
+and thank you for choosing the CEV Northern Light to dedicate your skills and passion to in our effort to explore where no being has before. Please take a few minutes to read this document and our attached [Regulations](https://github.com/Occulus-Server/Occulus-Eris/wiki/Northern-Light-Regulations) to make your stay as comfortable and safe as possible. In this document we'll go over your rights and liberties and responsiblities as a crew aboard the Northern Light.
 
 ## Your Basic Rights as a Crewmember:
 As a Northern Light crewman, or one of it’s many third party contractors you’re entitled to many unquestionable rights, to remind you of them…
