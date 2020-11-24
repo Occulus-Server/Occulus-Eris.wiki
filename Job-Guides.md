@@ -1,3 +1,5 @@
+For everything you need to know about your relevant job choice.
+
 ## CEV Northern Light Command
 [[Command SOP]]
 ## Cobalt Aegis Security
