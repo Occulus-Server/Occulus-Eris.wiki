@@ -14,7 +14,9 @@ For everything you need to know about your relevant job choice.
 ## Nanotrasen Science Division
 [[R&D SOP]]
 ## The Church of the Mekhane
+[[Mekhane Doctrine and Mission Statement]]
 ## The Club
+[[The Menu]]
 ## Other
 [[General Crew SOP]]<br>
 [[Northern Light Regulations]]
