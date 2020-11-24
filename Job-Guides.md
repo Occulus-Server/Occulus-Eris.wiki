@@ -16,5 +16,5 @@ For everything you need to know about your relevant job choice.
 ## The Church of the Mekhane
 ## The Club
 ## Other
-[[General Crew SOP]]
+[[General Crew SOP]]<br>
 [[Northern Light Regulations]]
