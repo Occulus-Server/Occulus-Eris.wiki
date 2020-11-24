@@ -6,7 +6,7 @@
 ## Einstein Engineering
 [[Engineering SOP]]
 ## Free trade Union
-[[FTU SOP]]
+[[Free Trade Union SOP]]
 ## Nanotrasen Medical Division
 [[Medical SOP]]
 ## Nanotrasen Science Division
