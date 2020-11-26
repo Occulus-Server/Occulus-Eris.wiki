@@ -117,3 +117,8 @@ Additionally, detainees have the following privileges that may only be revoked i
 Detainees may request other things outside of these rights and privileges. Additional requests may be approved or denied at the discretion of the acting commanding officer at your site.
 
 While a person or persons are detained someone within your department should be working towards a resolution with the client, the detainee, and any local law enforcement involved. Remember: _Holding someone for a few minutes will not resolve an underlying problem._
+
+***
+
+_For anyone unlucky enough to be posted at the Northern Light..._<br>
+_Listen, there's more to this ship than the officers are going to tell you. Keep an eye out for weird stuff and the others departments you're working with. Word is Solgov is involved with this and who knows what else. Don't let your guard down and tell the LT if you see anyone acting weird..._
