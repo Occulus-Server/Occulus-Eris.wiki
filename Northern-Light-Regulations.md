@@ -4,17 +4,17 @@ The Northern Light's regulations exist as a guideline for what is and isn't allo
 ***
 
 ### Minor Violations:
-* **Minor trespassing into areas not granted by ID access** - 300cr paid to the trespassed department in question.
-* **Theft of property belonging to another employee or company** - 300cr paid to offended department/item returned.
+* **Minor trespassing into areas not granted by ID access** - 600cr paid to the trespassed department in question.
+* **Theft of property belonging to another employee or company** - 600cr paid to offended department/item returned.
 * **Possession of a Contraband Item** - confiscation with re-compensation within reason.
 * **Possession of lethal munitions without registration/reason** - confiscation with re-compensation within reason.
-* **Vandalism** - 300cr fine
-* **Animal cruelty** 500cr fine
+* **Vandalism** - 600cr fine
+* **Animal cruelty** 800cr fine
 ***
 ### Moderate Violations:
 * **Major tresspass into areas of high security** - Detainment followed by questioning pending command orders.
-* **Minor neglect of Duty** - 800cr fine, command notified.
-* **Assault with capability** - Detainment followed by questioning + 1500cr fine.
+* **Minor neglect of Duty** - 1000cr fine, command notified.
+* **Assault with capability** - Detainment followed by questioning + 2000cr fine.
 * **Battery** - Detainment followed by questioning, command notified for further resolution if needed.
 ***
 ### Major Violations
