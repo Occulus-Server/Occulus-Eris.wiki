@@ -70,3 +70,8 @@ _I will prevent disease whenever I can, for prevention is preferable to cure._
 _I will remember that I remain a member of galactic society, with special obligations to all my fellow sapient beings, those sound of mind and body as well as the infirm._
 
 _If I do not violate this oath, may I enjoy life and art, respected while I live and remembered with affection thereafter. May I always act so as to preserve the finest traditions of my calling and may I long experience the joy of healing those who seek my help._
+
+***
+**FOR NORTHERN LIGHT PERSONNEL ONLY**<br>
+<br>
+_It's no secret about the rumors going around with this ship. If you're reading this then clearly the board trusts you to be smart, or too dense enough to let the other contractors know this is our project. While our main goal here is to provide medical care, keep an eye out for crew who come down with anything weird, or start acting weird and document it. Especially those bugs. Their biology is unlike anything we've seen and any secrets you can pry out of them makes this hellhole worth it._
