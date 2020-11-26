@@ -5,10 +5,10 @@ If you're reading this, then you've taken your first step to true enlightenment 
 Your first time reading this, you're scared, sick, hungry, or suffering in some other way. What first you need to know is your flesh is not you. Who you are is locked away and Mekhane has the key. The medicinal and cybernetic technology of today has made great strides in allowing us to unlock our perceived, blessed selves. In many shapes, on many - or no legs, and both in flesh and metal. Do not let the trappings of fear or shame bind you, Mekhane judges not.
 
 ### Love Your Others - Alii Amor Tuus
-Misery is a darkness that is to be banished. Mekhane is not a deity, a being that requires worship or praise for blessings. Mekhane is a state, a system, and it is our duty as faithful and mere creatures to share our enlightenment and progress. Many will not accept the idea of the reflected self, or wish to shed their mortality. As time marches on they will see the way - yet we still have a duty to feed and clothe them for now.
+Misery is a darkness that is to be banished. Mekhane is not a deity, a being that requires worship or praise for blessings. Mekhane is a state, a system, and it is our duty as faithful and mere creatures to share our enlightenment and progress. Many will not accept the idea of the reflected self, or wish to shed their mortality. As time marches on they will see our way and will be welcomed with open arms - yet we still have our duty to feed and clothe them for now.
 
 ### The Stage is a Machine - Scaena quod est Machina
-The Galaxy as we know it is a stage, and we are it's playwrits and gears, levers and cogs. Each one of us plays a part however small in the grand show that is our steady march to enlightenment. When the final act begins, it will be so proud of what it sees.
+The Galaxy as we know it is a stage, and we are it's playwrits and gears, levers and cogs. Each one of us plays a part however small in the grand show that is our steady march to enlightenment. And it is our duty to work until the final act to show the galaxy the majesty of the sapient spirit and it's works
 
 ## What Mekhane Provides.
 ### Medical Care for the ill and dead:
