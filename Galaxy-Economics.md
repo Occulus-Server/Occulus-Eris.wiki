@@ -12,4 +12,7 @@ Countless types, ranging from the Sol Federal Mark to printed steel coins on som
 ### Sol Federal Mark
 The Sol Federal Mark, or Mark, also abbreviated with a capitol 'M' is the currency recognized by almost every human colony and system within it's borders. While almost 70% digital, the Mark still goes strong as a note, especially in more rural areas where banking information is difficult to receive. Currently compared to the credit it's going rate is 3 marks to 1 credit.
 
-### Dominion chit 
+### Dominion Chit 
+The Dominion Chit is unique in the sense that very little of it is digital, and infact mostly precious metals and alloys pressed into coins. The Chit is pressed and regulated by the Dominion's Banking House on Moghes' capitol. This also means that the chit is backed by it's own value as the metals it's made in have an actual use in all things from consumer goods to electronics. It's current conversion rate to the E-credit is a healthy 1.25 : 1 ratio.
+
+### The Skrellian Thaler
