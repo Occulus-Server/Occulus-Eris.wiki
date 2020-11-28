@@ -16,3 +16,9 @@ The Sol Federal Mark, or Mark, also abbreviated with a capitol 'M' is the curren
 The Dominion Chit is unique in the sense that very little of it is digital, and infact mostly precious metals and alloys pressed into coins. The Chit is pressed and regulated by the Dominion's Banking House on Moghes' capitol. This also means that the chit is backed by it's own value as the metals it's made in have an actual use in all things from consumer goods to electronics. It's current conversion rate to the E-credit is a healthy 1.25 : 1 ratio.
 
 ### The Skrellian Thaler
+The Skrellian Thaler is almost an entirely digital currency regulated by the Z’vrhqi(Zee-Veri, when pronounced poorly in galcom) lineage. While an expansive family name, the control they've had on the printing and value of the Thaler is seen as oppressive by some, only kept in check by other political powers. When in physical form the currency is represented by a synthetic crystalline 'bead' shaped trinket, the color only seen by the skrellian vision spectrum noting it's worth. While to other species the beads only seem to be a clear or murky white. It's current exchange rate to the credit is a 2.15 : 1.
+
+### The Tajaran Alliance Mint
+Known as mints(as in minted coins) in galcom, the Tajaran Alliance's currency was adopted by the species' separated governments before their contact with the Teshari. The mint is a series of coins unique in the sense that it was designed with an anti-counterfeit measure from the start, the metal etched and engraved with circuitry housing a small 'legitimacy' program that can be wirelessly checked against. This however has translated poorly to the digital banking age both making electronic fraud much more appealing, and giving the mint a poor 20 : 1 exchange ratio to the credit.
+
+
