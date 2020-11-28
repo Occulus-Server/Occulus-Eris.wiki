@@ -7,6 +7,7 @@ If you're reading this, by now it's no secret this ship defies all scientific ex
 For the moment however your job is to manage your relevant department and do your best to maintain the illusion that this is a purely exploratory venture, how you do that comes down to your relevant SOP and job title.
 
 ## Alert Codes and when to elevate them
+The ship's alert level can be updated from any console with a command oversight software, most often found on the bridge.
 ### Green
 Normal operating conditions, only bring the ship down to this level when you are sure beyond a doubt the current threat has passed.
 
@@ -18,6 +19,15 @@ Red Alert is for a confirmed, major threat that must be handled. Just like code 
 
 ### Delta
 Code Delta is reserved only for a situation that requires a full destruction of the vessel. From either exsurgent threats or to keep it from enemy hands. While you and the crew are not expected to go down with the ship, this might be the case. Anyone not following your, or your fellow command orders can and should be pacified by any means required.
+
+## The Self Destruct device
+In Aegis' brig we've stowed a 200 kiloton fission explosive. While not as powerful as an AM warhead - it does the job. The device is activated by a hardware-only disk and six-digit code of which only some of us will get a fraction of for security reasons. In event the device **MUST** be detonated, consult with your fellow command staff first to piece together the authorization code and form a plan of evacuation. The authorization disk will be held with the ship's Captain or in his office. To deploy the device...
+* Set the bomb to be deploy-able via a panel on the front.
+* Insert the disk
+* Enter the complete code
+* Set the time, anchoring bolts, and safety off.
+
+Never give your part of the code out in any circumstance. Doing so will result in immediate revocation of crew status and what that entails.
 
 ## Known Actors
 This section is to let all command staff know just who and what may try to take the Northern Light from us, Aegis should not be wholly informed of this information, only what they need to know to keep an eye out.
@@ -38,3 +48,4 @@ It's a common occurrence holes to decks that don't, or shouldn't exist sometimes
 We do not know where it is, part of our mission is to find it. Some of our research experts suspect the drive might be responsible for this ship's state, but until we find it, we'll never know. If anyone questions too hard on the drive's location politely, but firmly inform them that it's classified for safety reasons.
 
 ### In Closing
+You among many others are now owners to the greatest scientific anomaly of the century. Share with your department or crew only what they need to know and we'll make it back to civilized space as heroes.
