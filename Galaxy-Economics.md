@@ -1,0 +1,15 @@
+## The Free Market... In Space!
+Just like today, the capitalist market is volatile and based on very little actual worth. While the energy-backed credit has given some basis of a product or service's true worth, the sheer amount of states and micro-economies make it's relative worth subjective. The rise of fabrication technology has also started to cause an upstir in the galactic market's growth and value and while it's adapting, how long it can be currency-backed is a question many experts debate.
+
+## Is the Galaxy Post Scarcity?
+Yes, but actually no. What is and isn't post scarcity is product-by-product and sometimes even artificially limited by lease and IP rights. Grown food such as produce and soy is cheap and easy to grow, only limited by water supply, while 'authentic' meat and livestock is more of a luxury. This meaning most dishes are made with synthetically cloned meat which is much easier to produce in mass.
+
+Consumer goods can be easily printed by a commercial, or industrial fabricator, also named 'lathes', if given the proper metals and plastics. However the intellectual property of these designs are still owned and thus need to be bought in limited print allowances, or leased. Of course this hasn't stopped the spread of pirated or cracked design disks or software.
+
+## What other money is out there?
+Countless types, ranging from the Sol Federal Mark to printed steel coins on some backwards farming colony. Not all of them are officially recognized by banking institutes, but where civilization goes, so does the concept of a trading note.
+
+### Sol Federal Mark
+The Sol Federal Mark, or Mark, also abbreviated with a capitol 'M' is the currency recognized by almost every human colony and system within it's borders. While almost 70% digital, the Mark still goes strong as a note, especially in more rural areas where banking information is difficult to receive. Currently compared to the credit it's going rate is 3 marks to 1 credit.
+
+### Dominion chit 
