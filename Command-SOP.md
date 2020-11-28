@@ -1,10 +1,16 @@
 ## FOR COMMAND EYES ONLY- CLASSIFIED
 This document is only for the authorized reading of members belonging to the Northern Light's command board. Reading this without authorization will result in immediate dismissal. Any command board distributing this will also face dismissal.
 
-### Your place aboard the Northern Light
+### Your Place Aboard the Northern Light
 If you're reading this, by now it's no secret this ship defies all scientific explanation. Where it came from, who owned it, what it's purpose was or who built it we have no current answers to. However what secrets the Northern Light holds will be the discovery of the century, and as one of it's joint owners the credit will be yours too when we all finally discover what makes this vessel tick.
 
 For the moment however your job is to manage your relevant department and do your best to maintain the illusion that this is a purely exploratory venture, how you do that comes down to your relevant SOP and job title.
+
+## The Chain of Command
+On a fully staffed shift, the command structure of the Northern Light should look like this
+1. The Captain on duty at the time
+2. The Executive officer, who is next in line for command should the Captain retire for the night or become unable to command
+3. The other department command staff, who step up to executive command depending on the situation and who is most available at the time. It should be noted that while the Church's eldest acolyte is a member of command, their status as investors on the light make them a last consideration.
 
 ## Alert Codes and when to elevate them
 The ship's alert level can be updated from any console with a command oversight software, most often found on the bridge.
