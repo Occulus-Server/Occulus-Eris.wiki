@@ -21,4 +21,5 @@ The Skrellian Thaler is almost an entirely digital currency regulated by the Zâ€
 ### The Tajaran Alliance Mint
 Known as mints(as in minted coins) in galcom, the Tajaran Alliance's currency was adopted by the species' separated governments before their contact with the Teshari. The mint is a series of coins unique in the sense that it was designed with an anti-counterfeit measure from the start, the metal etched and engraved with circuitry housing a small 'legitimacy' program that can be wirelessly checked against. This however has translated poorly to the digital banking age both making electronic fraud much more appealing, and giving the mint a poor 20 : 1 exchange ratio to the credit.
 
-
+### The ICC(Independent Colony Coalition) Note
+One of the more decidedly unstable and poorly exchangeable currencies, the ICC note has no real backing or central regulation making it both an appealing laundering currency for illegal acts, or just outright fraud. Interestingly enough the currency is almost all digital made scarce through a cryptology algorithm that becomes progressively more complex every year. When traded physically it's often through physical good and services agreed on through a trade-to-trade basis between all parties, making it's exchange rate to the credit difficult, if not impossible.
