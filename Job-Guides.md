@@ -12,7 +12,7 @@ For everything you need to know about your relevant job choice.
 ## Nanotrasen Medical Division
 [[Medical SOP]]
 ## Nanotrasen Science Division
-[[R&D SOP]]
+[[Research and Development SOP]]
 ## The Church of the Mekhane
 [[Mekhane Doctrine and Mission Statement]]
 ## The Club
