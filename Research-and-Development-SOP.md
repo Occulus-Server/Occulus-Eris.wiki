@@ -1,5 +1,5 @@
 ## Nanotrasen Research and Development History
-For two hundred years, Nanotrasen Medical Technology has been a loyal provider of cutting edge medicines, equipment, cybernetics, and biomodification to the galaxy's hospitals and infirm, all at fair prices. From our humble start as a small set of clinics, to our breakthrough discoveries in the element [[Phoron]], to now. Nanotrasen prides itself on it's contributions to the galaxy as not only a provider, but a part of it.
+For two hundred years, Nanotrasen Medical Technology has been a loyal provider of cutting edge medicines, equipment, cybernetics, and biomodification to the galaxy's hospitals and infirm, all at fair prices. From our humble start as a small set of clinics, to our breakthrough discoveries in the element Phoron, to now. Nanotrasen prides itself on it's contributions to the galaxy as not only a provider, but a part of it.
 
 ## Your Role in our Future
 However, none of this would be possible without the work of thousands of dedicated doctors and researchers like you in the medical fields, cyberbionics, xenocryptology, materials science, applied nanotechnology, and everything else in between. At Nanotrasen you serve the galactic species with your brillance and make it a brighter place.
@@ -16,8 +16,17 @@ While many drugs and devices and cybernetics are not allowed in Nanotrasen facil
 ## Xeno Flora and Fauna Containment Policy(Updated!)
 With the rapid expansion of human colonization, the market and field for xenobiology has only grown. Already many Nanotrasen products and patents are based off safely tested and studied life found on other worlds. It is however a science about **unknown** life, and as we discover and harness new finds safety protocols will be updated. 
 
-## Phoron Safety and You
+### Always...
+* Make sure **never** to touch an undocumented creature or plant with bare skin contact.
+* Have at least, preferably two research or security staff with you when studying undocumented life forms.
+* Keep undocumented life forms isolated by whatever means would logically contain them. 
+* Have a pre-planned method of rapid containment or escape should isolation fail.
+* (UPDATED) Under **NO** circumstances is research staff to allow an undocumented lifeform to enter a body cavity, even if it asks nicely.
 
+## Phoron Safety and You
+Phoron, alongside the soul crypt has been a corner stone in Nanotrasen's massive success over the past few decades. Phoron is a highly stable, toxic and mutagenic element that can exist in solid, liquid or gas form with a flashpoint of 80 degrees Celsius. Phoron, named after the astrogeologist who had discovered it - Doctor James Phorsey is number 152 on the Periodic table with an atomic number of 152, and an atomic weight of 262. Phoron is an uncommon natural element that's only found in small satellites. Phoron however is very reactive under certain chemical conditions leading to it's use in many industrial and pharmaceutical applications.
+
+Raw Phoron in any form is very dangerous to the skin, eyes, hair or ingested and can contaminate clothes not suitably thick enough, phoron also has a very low flashpoint and can ignite in the air with as little as 5 PPM(Parts per million). Whenever handling phoron always make sure to wear PPE and double check it's containment methods(beaker lids, canister seals) to prevent undue contamination.
 
 ***
 ### For Northern Light Personnel only
