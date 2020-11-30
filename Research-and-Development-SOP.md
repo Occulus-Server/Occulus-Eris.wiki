@@ -14,6 +14,7 @@ In the case of live testing of prototype drugs, genetic splices, devices, cybern
 While many drugs and devices and cybernetics are not allowed in Nanotrasen facilities or in employee possession(See your Nanotrasen Employee Handbook), the **study** of such contraband is allowed in lab environments pending an approved CR-124 form from your supervisor. Contraband articles or their research should not leave the lab unless for transport.
 
 ## Xeno Flora and Fauna Containment Policy(Updated!)
+With the rapid expansion of human colonization, the market and field for xenobiology has only grown. Already many Nanotrasen products and patents are based off safely tested and studied life found on other worlds. It is however a science about **unknown** life, and as we discover and harness new finds safety protocols will be updated. 
 
 ## Phoron Safety and You
 
