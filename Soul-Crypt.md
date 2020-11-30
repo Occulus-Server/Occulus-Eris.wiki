@@ -25,7 +25,7 @@ With proof of human immortality within reach, the rest is a much less interestin
 ## Soul Crypts Today
 Only in the past twenty years have Soul Crypts become a 'main stream' thing, having undergone several changes, operating system updates and models becoming more and more efficient and compact. Soon changing from just a immortality method to a health and wellness monitor too. However as Nanotrasen owns the patent to these devices and their operating systems, they're either too expensive or not an option to the suitably paranoid. 
 
-This has also raised some uncomfortably legal questions in the past few decades, while the definition of murder hasn't changed. Some Judges in Solgov space have gone more lenient on sentencing that had a re-sleeved victim. It's also become a privacy and rights concern debate if read memories from a suspect's soul crypt are legally permissible in court, not to mention the implications of capitol punishment.
+This has also raised some uncomfortably legal questions in the past few decades, while the definition of murder hasn't changed. Some Judges in Solgov space have gone more lenient on sentencing that had a re-sleeved victim. It's also become a privacy and rights debate if read memories from a suspect's soul crypt are legally permissible in court, not to mention the legal battleground Capitol punishment has gone through and just when it should be applied.
 
 ## How Accepted are Soul Crypts?
 While humanity took to CIBs with mostly positive, but still mixed reactions over the past fourty years, they've become common on the frontier or those working in high-risk careers. While those in the core world can't afford, don't need or don't wish to subscribe to Nanotrasen's mandatory software service for them.
