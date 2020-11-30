@@ -11,6 +11,7 @@ It goes without saying all designs, schematics, blueprints, prototypes and test 
 In the case of live testing of prototype drugs, genetic splices, devices, cybernetics or otherwise to outside contractors, the prototype should be rented to the tester for a modest fee within the market range of the prototype's design. The tester must also be informed of Nanotrasen's mandatory IP rights reserved with a signature to confirm their understanding. The tester must also be aware that they are infact **testing** a prototype device or drug and must return it(if possible) within a reasonable time frame with as much feedback as possible. Please inform your supervisor if a prototype is not returned within the estimate time frame.
 
 ### Contraband Technology Policy
+While many drugs and devices and cybernetics are not allowed in Nanotrasen facilities or in employee possession(See your Nanotrasen Employee Handbook), the **study** of such contraband is allowed in lab environments pending an approved CR-124 form from your supervisor. Contraband articles or their research should not leave the lab unless for transport.
 
 ## Xeno Flora and Fauna Containment Policy(Updated!)
 
