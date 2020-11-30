@@ -27,7 +27,7 @@ Only in the past twenty years have Soul Crypts become a 'main stream' thing, hav
 
 This has also raised some uncomfortably legal questions in the past few decades, while the definition of murder hasn't changed. Some Judges in Solgov space have gone more lenient on sentencing that had a re-sleeved victim. It's also become a privacy and rights concern debate if read memories from a suspect's soul crypt are legally permissible in court, not to mention the implications of capitol punishment.
 
-## How accepted are Soul Crypts?
+## How Accepted are Soul Crypts?
 While humanity took to CIBs with mostly positive, but still mixed reactions over the past fourty years, they've become common on the frontier or those working in high-risk careers. While those in the core world can't afford, don't need or don't wish to subscribe to Nanotrasen's mandatory software service for them.
 
 the Skrell took to them with no hesitation, making the ruling lineages major investors in Nanotrasen almost overnight. The Dominion has all but outlawed Soul Crypts together, while they appeal to the Unity's eternal perfection of a purpose and craft. Some Disciples feel it denies them their part in the final battle against The Unmaker. Other species such as the Tajara, Teshari and others have mixed feelings much the same as humanity be it cultural, religious or anti-corporatism reasons. 
