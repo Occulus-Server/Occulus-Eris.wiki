@@ -30,6 +30,18 @@ Raw Phoron in any form is very dangerous to the skin, eyes, hair or ingested and
 
 ***
 ### For Northern Light Personnel only
+For Authorized Access Only! Password required: `*********`<br>
 
+Welcome to your new posting aboard the Northern Light, no doubt you've been briefed just about it's origins, or more accurately; lack of origin. Just what this expedition is about is your company secret to keep as we've made it possible for this vessel to even be able to launch or have the money for so many contractors. While your role is to design prototypes with our untested AI-assisted schematics algorithm and secure xenobiological samples, that's much more of a distraction than the real focus - this ship's secrets.
+
+We've narrowed down our focus of the most anomalous incidents and articles that we want you and your team to look into. Firstly the roaches and spiders. They're unlike anything we've seen and their genetic sequences are for lack of a better word 'locked', unable to even be examined as if by design. Whatever you and the medical branch here can learn will be invaluable.
+
+Secondly, the anomalous artifacts that turn up. They're held to no pattern or motif, only that they have minor anomalous properties or give a tangible sense of unease. You're free to buy or trade these off other contractors - or even study their effects on living beings. However their nature should not be revealed to the crew at large.
+
+Thirdly, the 'Deep Maints' as they're known. They defy all explanation and hold secrets of just how they work if only we can get research staff down there long enough. You're encouraged to tag along with other contractors who find these and only want to loot them selfishly - infact it might save you having to hire a security detail. However if you find anything of value that might explain these anomalies you have full right to secure it by any means that isn't outright violence. We suggest bribery.
+
+Finally, and most importantly - The Bluespace Drive. We've never found it in the aft of the ship despite there being a functioning gravity generator and place for a reactor engine. While the drive can be activated manually or set to an interval timer... It's lack of location is a major theory it might be responsible for the ship's nature. For now command and Einstein Engines are to tell anyone curious the drive's location is classified to prevent sabotage.
+
+Good luck, and remember - this is not to be public knowledge.
 
 
