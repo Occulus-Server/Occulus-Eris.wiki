@@ -8,9 +8,14 @@
 
 ## Shield Generator Safety Guidelines
 
+## Gravity Generator Guidelines
+
 ## Fire Hazard Policy and Procedures
 
 ## Workplace Modification Guidelines
 
+## Bluespace Drive Policy for Northern Light Personnel
 
 
+***
+Secret note goes here
