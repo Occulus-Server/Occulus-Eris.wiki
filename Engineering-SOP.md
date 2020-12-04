@@ -9,7 +9,7 @@ The Compressed Fractal Matter Matrix Engine, also known as the Supermatter is a 
 
 The Supermatter is in short, highly compressed phoronic matter that reacts when energized or contact with an oxygen-enriched environment releasing energy in the form of heat and radiation as well as phoron and oxygen. This heat and radiation is most often utilized by radiation collection panels or thermal turbine generators. For this reason the Supermatter must remain in a sealed environment with a gas loop that can vent the excessive heat and filter the unwanted gasses. Much like a fire, the Supermatter is most dangerous when a chain reaction starts from excessive heat buildup.
 
-In the event of a runaway reaction: 
+**In the event of a runaway reaction:** 
 * First, establish the cause of the issue, it might be a breach of containment/the loops or the cooling loop has insufficient gas pressure to vent the heat.
 * If it is a containment issue, see below **Ejecting the Supermatter**, otherwise continue these steps: Connect more coolant gas to the cooling loop, if this does not control the reaction - look for a bypass valve named 'emergency bypass valve'. This will connect the cooling and containment loops to balance out the pressure and heat.
 ### Ejecting the Supermatter
