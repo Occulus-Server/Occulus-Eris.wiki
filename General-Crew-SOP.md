@@ -4,11 +4,10 @@ and thank you for choosing the CEV Northern Light to dedicate your skills and pa
 ## Your Basic Rights as a Crewmember:
 As a Northern Light crewman, or one of it’s many third party contractors you’re entitled to many unquestionable rights, to remind you of them…
 * Whatever civil rights your citizenship to a governing entity allows.
-* Whatever civil rights your workplace may fall under.
-* A right to a clean and safe workspace
-* The means and tools to complete all your work safely and in a timely manner
-* A right to representation regarding workplace disagreements
-* A right to a personal defense weapon
+* May store and bear handguns, longarms, or energy weapons and any kind of nonlethal munitions.
+* Conduct business which is not inconsistent with their contract, and is not connected with selling other inhabitant’s or organization's property.
+* Protect themselves and any other inhabitant in case of immediate risk of loss of life or severe bodily harm.
+* Appropriate everything found within uninhabited sections of the vessel, if it is not the property of any inhabitant or organization on board.
 
 While most of these explain themselves. What defines a personal defense weapon will be clarified later.
 
