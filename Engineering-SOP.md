@@ -16,6 +16,13 @@ The Supermatter is in short, highly compressed phoronic matter that reacts when 
 * If this does not help and the Supermatter is still reacting out of control and becoming unstable, your next step is to find the **containment shutters button**, followed by the **ejection toggle**. You MUST make sure the blast door leading to the void is open before ejecting the Supermatter, otherwise your vessel will be in unavoidable trouble.
 
 ## Hull Breach Safety Guidelines
+So long there have been hulls, they've been breached and brave engineers to fix them. Hull breaches pose a serious threat to all life aboard a vessel or habitat for obviuos reasons. If your site suffers a breach your priorities are in this order:
+
+1. Your own safety
+2. The integrity of the site
+3. The lives of other personnel
+
+While it may seem callous, vacuum exposure is a quick killer where one is expected to self rescue if possible. Your own safety comes above the site as you cannot repair it if injured or dead. When the breach, or breaches are repaired can you solve all the other problems such as the loss of pressure or casualties.
 
 ## Shield Generator Safety Guidelines
 
