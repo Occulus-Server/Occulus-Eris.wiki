@@ -35,6 +35,7 @@ Most shield generators by design today operate at a high power draw and take up 
 Other standard settings should also be familiarized, while more settings draw more power, they all have their unique uses.
 
 ## Gravity Generator Guidelines
+Gravity generators are a vital component to most habitats as long-term life in microgravity leads to health complications. However gravity generators themselves pose a unique set of challenges, both posing a major radioactivity hazard and prone to drawing in debris and asteroids. If Gravity generation must be suspended it's vital to be done in PPE that is rated to protect from ray-based emissions up to gamma spectrum. This protection is also required when enabling gravity.
 
 ## Fire Hazard Policy and Procedures
 
