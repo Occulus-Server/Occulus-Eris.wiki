@@ -25,6 +25,14 @@ So long there have been hulls, they've been breached and brave engineers to fix 
 While it may seem callous, vacuum exposure is a quick killer where one is expected to self rescue if possible. Your own safety comes above the site as you cannot repair it if injured or dead. When the breach, or breaches are repaired can you solve all the other problems such as the loss of pressure or casualties.
 
 ## Shield Generator Safety Guidelines
+Most shield generators by design today operate at a high power draw and take up at least 30% of a ship or habitat's grid needs. While a heavy energy price this has vastly improved both structure and personal security. Shield generators should at all times have the following settings enabled
+
+* Hyperkinetic Objection Protection: This will prevent asteroids from causing damage
+* Hull Shielding: This makes the shield stay flush to the vessel or habitat
+* Multi-Dimensional Field Warp: So more than one deck is protected
+* Atmospheric Containment: While more of a suggestion, this setting won't allow pressure to escape in event of breach.
+
+Other standard settings should also be familiarized, while more settings draw more power, they all have their unique uses.
 
 ## Gravity Generator Guidelines
 
