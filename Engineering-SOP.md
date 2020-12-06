@@ -38,8 +38,10 @@ Other standard settings should also be familiarized, while more settings draw mo
 Gravity generators are a vital component to most habitats as long-term life in microgravity leads to health complications. However gravity generators themselves pose a unique set of challenges, both posing a major radioactivity hazard and prone to drawing in debris and asteroids. If Gravity generation must be suspended it's vital to be done in PPE that is rated to protect from ray-based emissions up to gamma spectrum. This protection is also required when enabling gravity.
 
 ## Fire Hazard Policy and Procedures
+Fires pose a unique risk to void-bound habitats and vessels. Unlike a traditional fire that's contained then attacked. Fires aboard pressured structures should be contained and then ventilated. Most often fires in pressurized spaces burn too hot and flash over too quickly to handle directly with pressure suits or turnout gear - It's far easier to remove windows or structure at the seat of the fire rooms and let vacuum do the rest. If the seat of the fire is too far from the outside the next resort is to use the atmospherics system to siphon the hot air and gasses. However this poses the risk of heating the entire life support system.
 
 ## Workplace Modification Guidelines
+
 
 ## Bluespace Drive Policy for Northern Light Personnel
 
