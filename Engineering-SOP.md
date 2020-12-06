@@ -44,7 +44,7 @@ Fires pose a unique risk to void-bound habitats and vessels. Unlike a traditiona
 As a standard part of EES contracts, on-site engineers are permitted limited right to modify their work site how they see fit for comfort and efficiency. Their work departments(I.E. Engine room, gravity generator room, life support room, etc) have no restrictions on structural modification. Areas outside of this are subject to permission of the relevant department, or in the cases of public use areas(Lobbies, dorms, maintenance areas) common courtesy and sense.
 
 ## Bluespace Drive Policy for Northern Light Personnel
-
+At the time of writing this, the BSD aboard the Northern Light has still not been found. While it functions on an automated 36 hour schedule and can be activated manually. The mystery remains of just where it is housed. While EES contractors are encouraged to try and find the component ship, current policy about it's location is a simple "it's classified" citing security reasons to prevent sabotage. The command council is still offering a large sum to EES if it is found. 
 
 ***
 Secret note goes here
