@@ -2,10 +2,10 @@ It's a big galaxy, and while Fermi's paradox has been more or less answered by t
 
 ## Humanity
 
-##Unathi
+## Unathi
 
-##Skrell
+## Skrell
 
-##Tajara
+## Tajara
 
-##Teshari
+## Teshari
