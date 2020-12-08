@@ -1,5 +1,5 @@
 The people and groups that matter in the galaxy.
 
-* [[Known Species]]<br>
+* [[Major Species]]<br>
 * [[Major Governments]]<br>
 * [[Minor Factions]]
