@@ -13,8 +13,6 @@ While the idea floated to let the colonies and habitats outside of Sol have auto
 * The United Nations would expand and rename itself to The United Terran Systems and act as a federal state to oversee basic human rights, liberties, communications, representation and defense.
 * Corporations that had successfully made colonization or exploration efforts were required to be sell at least 10% of their shares to the entity of The United Terran Systems in exchange for these protections. 
 
-
-
 ## Branches
 
 ## Federal Mandates
