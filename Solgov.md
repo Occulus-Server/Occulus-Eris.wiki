@@ -13,6 +13,7 @@ While the idea floated to let the colonies and habitats outside of Sol have auto
 * The United Nations would expand and rename itself to The United Terran Systems and act as a federal state to oversee basic human rights, liberties, communications, representation and defense.
 * Corporations that had successfully made colonization or exploration efforts were required to be sell at least 10% of their shares to the entity of The United Terran Systems in exchange for these protections. 
 
+Formalized officially in 2332, signed by every United Nations member and 59 independent or corporate colonies, The United Terran Systems - nicknamed Solgov by the media, presented a new, united future for humanity in their new place among stars they were not alone in.
 ## Branches
 
 ## Federal Mandates
