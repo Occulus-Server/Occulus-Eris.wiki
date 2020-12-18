@@ -11,7 +11,7 @@ While the idea floated to let the colonies and habitats outside of Sol have auto
 * Frontier colonies were allowed to secede to form their own independent or corporate-aligned states peacefully while remaining under the new defense pact of The United Terran Systems.
 * Colonies or systems that did declare independence were mandated to invest in military and naval defense for both their own well being and to act in defense of all of humanity should the need arise. 
 * The United Nations would expand and rename itself to The United Terran Systems and act as a federal state to oversee basic human rights, liberties, communications, representation and defense.
-* Corporations that had successfully made colonization or exploration efforts were required to be sell at least 10% of their shares to the entity of The United Terran Systems in exchange for these protections. 
+* Corporations that had successfully made colonization or exploration efforts were required to be sell at least 10% of their total shares to the entity of The United Terran Systems in exchange for these protections. 
 
 Formalized officially in 2332, signed by every United Nations member and 59 independent or corporate colonies, The United Terran Systems - nicknamed Solgov by the media, presented a new, united future for humanity in their new place among stars they were not alone in.
 
@@ -29,6 +29,17 @@ Strongly tied to the Naval Branch, the Comms Branch is responsible for the upkee
 The Legislative Branch is responsible for the laws and their enforcement regarding human rights and liberties all nations and systems within Solgov are bound to, and the representation of all members of Solgov's Federal Republic process. While every state and system member of Solgov picks it's representatives based on their population, the republic process is designed to try and give every voice equal voting power. However in practice this often results in more populated and prosperous systems having much more sway in legislative direction.
 
 ## Basic Federal Rights
+While Solgov is made up of many old and new human states, systems and corporations letting them all self-govern to an extent, part of it's constitution is what rights, liberties and protections every citizen within it are entitled to. Ranging from common sense laws since before humanity took flight into space, and new ones that have emerged from technological progress.
 
+* A human is defined as someone born with at least 85% genetic compatibility with a baseline, naturally born human, or any other being that is legally a citizen of a Solgov member. A human is entitled to a clean, healthy life however long that may naturally be.
+* Every human is afforded free movement between all Solgov states and territory, this right may not be infringed by any member state of Solgov.
+* Every human is allowed a trial by jury or judge for any charged crime within a Solgov territory. Cases may be appealed to Solgov courts. However only Solgov Federal courts reserve the rights for capitol punishment of any human.
+* No human shall ever be subjected to enslavement, defined as state or corporate enforced labor without compensation.
+* Any human that renounces their citizenship to Solgov legally declares themselves no longer human.
+* No human shall willingly make contact with an unknown species that shows sapience and communication, that right is reserved for Solgov as a diplomatic body.
+* No human shall engineer, build, design or cooperate with any intent to create a self-improving intelligence.
+* No human shall engineer, build, design or cooperate with any intent to create a weapon, device, program or tool that poses an exusurgent threat to humanity as a whole.
+* Every human is unique, and may not have a digital copy of their minds willing or unwillingly redistributed while the original mind is still alive.
 
 ## Current Day
+WIP
