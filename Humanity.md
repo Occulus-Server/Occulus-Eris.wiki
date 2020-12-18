@@ -1,4 +1,10 @@
 ## Overview
+* **Species Type:** Sapient Humanoid Primate
+* **Population:** ~30 Billion
+* **Population Demographic Majority:** Genetically Modified Human
+* **Common Language:** Sol Common
+* **Government Type:** Federal Republic
+
 A species dating back roughly 200,000 years old, humanity is by far the most genetically varied species to date in the galaxy both cosmetically and biologically. Typically known as upright, bipedal primate-likes without fur the 'average' look of the human has changed so radically two humans from different homes might be nearly completely alien to each other in look and function.
 
 ## Biology
