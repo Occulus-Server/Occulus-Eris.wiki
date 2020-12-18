@@ -6,6 +6,15 @@ Despite it's grandiose name, Solgov's official name is The United Terran Systems
 
 By the end of the 23rd and mid 24th century the identity of Terra's major nations became much more faded. The Bluespace Drive which had built upon the technology of Bluespace gates using the discovery of phoron and it's energy potential cut out the dependency for a new colony to construct it's own gate to stay connected. This ontop of new expeditions into the Orion Arm being funded by corporations or other private entities rather than states quickly spread humanity too far out to remain in practical reach of their home nations.
 
+While the idea floated to let the colonies and habitats outside of Sol have autonomous or corporate identity, the logistics of it hadn't been worked out until first contact with the Skrell in 2328 when a Skrellian expedition vessel had accidentally made contact with a private mining barge in the Cerberus system. Although a bloodless(and fruitless) first contact many colonies and systems were frightened by what little protections they had in event the Skrell were not peaceful, threatening to defect to corporate or lawless entities that could defend them. Faced with both first contact fears and just the sheer space between Sol and the frontier, the United Nations of Terra put forward a reformation bill that altered the structure of it's dated system. 
+
+* Frontier colonies were allowed to secede to form their own independent or corporate-aligned states peacefully while remaining under the new defense pact of The United Terran Systems.
+* Colonies or systems that did declare independence were mandated to invest in military and naval defense for both their own well being and to act in defense of all of humanity should the need arise. 
+* The United Nations would expand and rename itself to The United Terran Systems and act as a federal state to oversee basic human rights, liberties, communications, representation and defense.
+* Corporations that had successfully made colonization or exploration efforts were required to be sell at least 10% of their shares to the entity of The United Terran Systems in exchange for these protections. 
+
+
+
 ## Branches
 
 ## Federal Mandates
