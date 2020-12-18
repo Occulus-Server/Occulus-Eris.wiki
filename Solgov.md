@@ -1,5 +1,5 @@
 ## Overview
-Solgov is the joint Federal authority of humanity. While named after humanity's home system - Sol, it functions more as a mutual defense pact and communications network more than a far-reaching state with control over all of it's territory.
+Solgov is the joint Federal authority of humanity born from a reformed United Nations. While named after humanity's home system - Sol, it functions more as a mutual defense pact and communications network more than a far-reaching state with control over all of it's territory.
 
 ## History
 Despite it's grandiose name, Solgov's official name is The United Terran Systems, simply nicknamed Solgov due to it's representative headquarters on Mars and it's history as a communications agreement when humanity was still confined to Sol. As humanity colonized it's home star system in the mid 22nd century, the means for colonies and habitats to stay in touch with Terra became a pressing concern. However as quantum entanglement communications became more of a practical technology than just a physics theory, the nations of Terra had invested in networks using these breakthroughs to remain in contact with their colonies, while still lightyears away, populations as far as Pluto could send mail back home.
@@ -42,4 +42,4 @@ While Solgov is made up of many old and new human states, systems and corporatio
 * Every human is unique, and may not have a digital copy of their minds willing or unwillingly redistributed while the original mind is still alive.
 
 ## Current Day
-WIP
+While Solgov functions today and has done a passable job of protecting humanity from pirates, civil rights abuses and created work for billions. It's fallen into the typical traps of a federal republic: lobbying, out of touch representatives, wasted taxes, embezzlement and corruption. The list goes on. Much like democracy however the status quo stays the same, after all: "It's a flawed system, but it's better than the rest of them."
