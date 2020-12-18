@@ -14,8 +14,16 @@ While the idea floated to let the colonies and habitats outside of Sol have auto
 * Corporations that had successfully made colonization or exploration efforts were required to be sell at least 10% of their shares to the entity of The United Terran Systems in exchange for these protections. 
 
 Formalized officially in 2332, signed by every United Nations member and 59 independent or corporate colonies, The United Terran Systems - nicknamed Solgov by the media, presented a new, united future for humanity in their new place among stars they were not alone in.
+
 ## Branches
+### Naval Branch:
+One of the core branches of the federal power of Solgov, the Naval Branch is responsible for the mustering and organization of representing states and systems navies as they act in defense of each other and Solgov as a whole. Currently every nation, colony or state is mandated to draft 15% of it's armed forces to act and deploy on Solgov orders, such orders can range from anti-pirate activity or other peace-keeping duties in humanity's mutual interest.
+
+### Diplomatic Branch:
+### Communications Branch:
+### Legislative Branch:
 
 ## Federal Mandates
+
 
 ## Current Day
