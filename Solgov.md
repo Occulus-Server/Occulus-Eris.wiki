@@ -17,9 +17,11 @@ Formalized officially in 2332, signed by every United Nations member and 59 inde
 
 ## Branches
 ### Naval Branch:
-One of the core branches of the federal power of Solgov, the Naval Branch is responsible for the mustering and organization of representing states and systems navies as they act in defense of each other and Solgov as a whole. Currently every nation, colony or state is mandated to draft 15% of it's armed forces to act and deploy on Solgov orders, such orders can range from anti-pirate activity or other peace-keeping duties in humanity's mutual interest.
+One of the core branches of the federal power of Solgov, the Naval Branch is responsible for the mustering and organization of representing states and systems navies as they act in defense of each other and Solgov as a whole. Currently every nation, colony or state is mandated to draft 15% of it's armed forces to act and deploy on Solgov orders, such orders can range from anti-pirate activity or other peace keeping duties in humanity's mutual interest.
 
 ### Diplomatic Branch:
+The Diplomatic Branch of Solgov is responsible for both first contact policy and relations with pre-spaceflight species and relations with major type 2 species such as the Skrell, Unathi and Tajaran Alliance. While not originally within the scope of Solgov's founding constitution and needs, it soon became it's own official branch as humanity came in contact with more and more sapient peoples.
+
 ### Communications Branch:
 ### Legislative Branch:
 
