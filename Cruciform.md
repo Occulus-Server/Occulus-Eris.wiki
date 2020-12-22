@@ -7,6 +7,6 @@ On the surface, the faith of Mekhane will gladly explain that Cruciforms work mu
 However, that's just what members of the faith will say. 
 
 ## History
-The origin of Cruciforms, and by extension the church itself is shrouded in ignorance and oaths of silence. Cruciforms themselves were first seen with Mekhane's reveal to galactic society
+The origin of Cruciforms, and by extension the church itself is shrouded in ignorance and oaths of silence. Cruciforms themselves were first seen with Mekhane's philanthropic reveal to society, openly given to the ill and injured much like the miracles of prophets in old faiths. This charity didn't stop with just those on death's door.
 
 ## The Truth
