@@ -12,7 +12,7 @@ The origin of Cruciforms, and by extension the church itself is shrouded in igno
 ## The Truth
 While the cruciform might seem to be supernatural in nature. It's merely a prime example of Arthur Clarke's third law. The Cruciform in truth works very much and is partly based off the Soulcrypt. How it differs however is it's half-organic nature - hosting of a premature, heavily altered symbiotic lifeform, the [[Cortical Borer]]. 
 
-Also unlike the Soulcrypt the Cruciform forms a bond with the bearer's neurology partly hosting their mind and 'downloading' it in event of death or removal rather than creating a save of the body and mind every half a minute. This hosting of the symbiote also explains the Cruciform's litany functions, the 'miracles' preformed by these devices tied to the host's neurological signals with the symbiote acting as an operating kernal. 
+Also unlike the Soulcrypt the Cruciform forms a bond with the bearer's neurology partly hosting their mind and 'downloading' it in event of death or removal rather than creating a save of the body and mind every half a minute. This bond of the symbiote also explains the Cruciform's litany functions, the 'miracles' preformed by these devices tied to the host's neurological signals with the symbiote acting as an operating kernal. 
 
 While the Church will also claim the implantation of a Cruciform is unremovable except in special circumstances and with care. The highest form of excommunication within the faith is the sudden severing of the Cruciform. While in this case it doesn't kill the host, it leaves them heavily crippled and mentally stunted. This however is reserved for those so vile in the faith's eyes true death is too kind a mercy. 
 
