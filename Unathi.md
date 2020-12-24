@@ -41,4 +41,17 @@ Outside of the rigid church structure and rules of the Unity lies the Redeemers,
 
 The Redeemer's beliefs are fundamentally rooted in the most extreme parts of the Unity and ideas of Unathi supremacy in the Moghes Dominion. Unlike most other believers of the Unity, the Redeemer's are violent and willing to kill those they deem servants of the Unmaker. That is to say any non-member of the Unity, and some even less pious members of the Unity they consider to have consorted with Heathens.
 
+### Spirits of the Unity
+**Uueoa-Esa, the Giver.** The Mother of Unathi. The most important of the Unity Spirits and one of the only with a gender, Uueoa is the creator of Unathi, and has created every individual Unathi, and is the Unathi race’s shared mother.
+
+**The Provider, The Father of all non-Unathi**. The second most important spirit, especially among non-Unathi converts to the Unity, and creator of all non-Unathi species. While not often portrayed as antagonistic, the Provider among harderliners, especially Redeemers is considered at best a lesser deity to the Giver.
+
+T**he Reclaimer, The spirit of death and rebirth.** When a being dies, they are said to go to the Reclaimer to be given new form by the Provider or the Giver. The Reclaimer is considered to be the primary spirit of many Redeemers, as many Redeemer cells consider the Reclaimer the giver of their rebirth, and the permission to kill those they consider unworthy of the Giver’s gift.
+
+**The Builder, The spirit of progress and Unathi Forge Cities.** Highly regarded among the Unathi, the Builder is second only to the Giver and Provider. And it’s said that every well made item has a portion of the Builder’s spirit in it.
+
+**The Unmaker.** A universally reviled spirit by all Unathi The Unmaker represents the antithesis of Unathi society as a spirit of destruction and war. Feared, and given heed only when war comes to try and satisfy it’s endless hunger for death and chaos. 
+
+**Minor Spirits.** These are not the only spirits for the Unity, and many Unity have a host of smaller less important spirits they pay heed to when they need to, a Farmer would pray to a spirit of hunting and good fortune for a good harvest for example.
+
 ## Current Day
