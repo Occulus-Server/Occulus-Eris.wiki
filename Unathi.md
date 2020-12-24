@@ -1,9 +1,9 @@
 ## Overview
-**Species Type:**
-**Population:**
-**Population Majority:**
-**Common Language:**
-**??? **
+**Species Type:**<br>
+**Population:**<br>
+**Population Majority:**<br>
+**Common Language:**<br>
+**??? **<br>
 
 
 
