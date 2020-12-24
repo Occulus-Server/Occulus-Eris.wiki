@@ -1,11 +1,9 @@
 ## Overview
-**Species Type:**<br> Sapient Bipedal Reptillian 
-**Population:**<br> ~13 Billion
-**Population Majority:**<br> Unathi
-**Common Language:**<br> Sinta'Unathi
-**Government Type:**<br> Polytheistic Theocracy
-
-Test??? 
+**Species Type:** Sapient Bipedal Reptillian<br> 
+**Population:** ~13 Billion<br>
+**Population Majority:** Unathi<br>
+**Common Language:** Sinta'Unathi<br>
+**Government Type:** Polytheistic Theocracy<br>
 
 ## Biology
 
