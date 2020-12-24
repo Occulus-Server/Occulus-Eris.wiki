@@ -9,7 +9,7 @@ Despite the unified theocracy of the Unathi the world of Moghes is still fairly 
 While seen and structured as a backwards theocracy by modern galactic society, the peace following the unification wars and tenets of the Unity resulted in a technological golden age that saw advancements in medicine, communication, weapon technology and food production. By the time Skrell had made first contact with the Unathi, the Dominion itself was close to unlocking their own way to space flight. Now allied with an advanced neighbor, the Unathi are free to seek out the stars and spread the Unity to those willing to listen. 
 
 ## Diplomatic Ties
-As stated in their history the Dominion's first contact was with the Skrell, while communication was difficult at first, skrellian scientists with the assistance of langauge AI bridged the gap between the species. The skrell always seeking strong allies in the slim event of war
+As stated in their history the Dominion's first contact was with the Skrell, while communication was difficult at first, Skrellian scientists with the assistance of langauge AI bridged the gap between the species. The diplomatic Skrell seeing a strong defense ally with an intelligent, hardy species who they had contacted first taught the Unathi's brightest minds in what they lacked to achieve space and FTL flight. While also arming them with modern(by Skrell) technology. While so far this pact hasn't been evoked by either the Skrell or Dominion, the prospect of having to fight two major species speaks all it needs to for the sake of peace. 
 
 ## Customs and Bans
 
