@@ -55,3 +55,4 @@ T**he Reclaimer, The spirit of death and rebirth.** When a being dies, they are 
 **Minor Spirits.** These are not the only spirits for the Unity, and many Unity have a host of smaller less important spirits they pay heed to when they need to, a Farmer would pray to a spirit of hunting and good fortune for a good harvest for example.
 
 ## Current Day
+Today the Unathi and Dominion are acknowledged as a major state and type 2 species sharing relations with both Solgov and the Skrellian Fleets. However compared to both their population and territory is much smaller, credited to both their late start in space flight and long lives and generation gaps. 
