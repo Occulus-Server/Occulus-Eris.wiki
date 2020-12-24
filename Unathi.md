@@ -24,5 +24,21 @@ While however a pacifist people now, aside from the Redeemer Sect, it's still a 
 However by serendipity, or to some accounts, the will of the Unity's Spirits, the Skrell had been the first contact with the Dominion. Trading with them the secrets to space and FTL flight, as well as the technology to thrive. In exchange should the Skrell ever need allies in war, they had only need call upon a species of hardy, long-lived reptiles now armed with advanced weaponry and BSD Drives. 
 
 ## Society
+It’s impossible to talk about Unathi society without talking about the complex Animistic Religion called the Unity. Having united their homeworld centuries ago, the Unity’s values have become part of much of the broader Unathi cultural spectrum. Values such as honor, the fulfilling of duties, preserverence and perfection of one’s craft.
+
+The main social unit of Unathi society is the clan. An extended family (Not necessarily blood related.) descended from an exceptional individual. Many Unathi have their voice heard through their clan elders, representives to the Disciple of their region. Though not every Unathi is part of a clan, who are labeled as Unbound.
+
+The Unbound make up the margins of Unathi society, either people who aren't part of the Unity, non-converts or people who have abandoned it, or individuals who have committed crimes severe enough to have their clan taken away from them. By default, any non-believer in the Unity is considered an Unbound. And the Unbound are by far the largest group the Redeemers recruit from.
+
+## The Unity
+While the Unity’s founding and uniting of Moghes is shrouded in mystery, its tenets are very clear. A universalist animistic faith that stresses the perfection of one’s craft and the perfection of one’s self. Priests called "Disciples" lead the faith, the bulk of whom act as bureaucrats and local functionaries of the areas they govern. Leading the leadership of the Dominion is a council of the highest ranked Disciples (Arch-Disciples), who consider themselves to be the voices and conduits of the spirits of the Unity. Having proven their devotion to the spirits by giving up their individual names, most Unathi have never seen an Arch-Disciple, as much of their edicts comes from members of the Unity lower down. Some less pious members of the Unity even doubt that they exist or have long since died.
+
+The core of the Unity's tenants is expressed through hard work and diligence, and among the Unity, and perfection of a craft is one of the final steps to enlightenment. A complex road to enlightenment, dictated by many rules. Foremost of which is a policy of pacifism, though a personal level. Most Unathi are permitted self-defense.  
+
+Many of the Unity's faithful endow great importance to its egalitarian ideals towards sapient life, claiming that all life is created equal. All outside converts are accepted, so long as a member of the Unity can vouch for an outsider's ability to honor the Unity's teachings. Because of this, despite mostly being practiced by Unathi, there remains a large minority of non-Unathi followers of the religion throughout known space.
+
+Outside of the rigid church structure and rules of the Unity lies the Redeemers, who are infamous for their breacher torpedoes and hardsuits. The Redeemers are considered a radical sect of Unathi religion born mostly out of Unbound converts back to the Unity. More zealous then even the most fervent clanbound believer and far more violent, The Redeemers used to function as the pursuit and craft of war of the Unity during it's bloody unification era. However over the generations has been culturally abandoned as a shameful, or unneeded relic of a more harsh time. Despite this, the Redemeers still have a strong base among the Unathi, and there are rumors that suggest that the Dominion still supports the Redeemers through their inaction towards them.
+
+The Redeemer's beliefs are fundamentally rooted in the most extreme parts of the Unity and ideas of Unathi supremacy in the Moghes Dominion. Unlike most other believers of the Unity, the Redeemer's are violent and willing to kill those they deem servants of the Unmaker. That is to say any non-member of the Unity, and some even less pious members of the Unity they consider to have consorted with Heathens.
 
 ## Current Day
