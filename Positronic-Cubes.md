@@ -6,7 +6,7 @@ The history of the Positronic Cube all said is rather dull and undramatic. By th
 
 While AIs have existed for decades they were limited by their need to naturally learn and grow. However with quantum computing the months it would take to build and teach an AI could be done in minutes hypothetically. 
 
-While early models showed promise, it took twenty years before GenTech revealed their first 'real' AI - SAS I, or Self Aware Synthetic Intelligence in a media interview with it taking questions on behalf of GenTech. 
+While early models showed promise, it took twenty years before GenTech revealed their first 'real' AI - SASI, or Self Aware Synthetic Intelligence in a media interview with it taking questions on behalf of GenTech. 
 
 Naturally what followed were questions of AI rights and the dangers of them. However GenTech as genre savvy as they were closely followed the mapping of the human brain, limits and all. Proving to the old United Nations at the time in court hearings that positronic intelligences could not self improve and while 'smarter' than humans in thinking speed and cognitive retention, showed no ability to greatly surpass anything organic. 
 
