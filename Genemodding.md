@@ -4,7 +4,13 @@ Genetic modification is defined by the artificial impact of intelligent life on 
 ## How Does it work?
 There isn’t one perfect, true way for today’s genemodding to be done just a selection of what's cost effective to be done. All splices done to the body can and often are done via specific tweaked retroviruses that target bone marrow sequences to steadily adapt the body to it's new DNA blueprint. The host of these changes will also be put into a limited statis within cryogenics pods to prevent undue stress on the body. A therapy that can take weeks, or up to months. 
 
-However with the widescale acceptance of Soulcrypts 
+However with the widescale use of Soulcrypt, custom-grown bodies as a solution for extreme or extensive modifications has become a tangible plausibility. 
 
 ## How Legal is it?
+The easy answer would be 'it depends where and what kind' however it's a much more complex topic than that. In Solgov space almost any genetic modification both practical and cosmetic is legally allowed. However most systems and worlds ban any splices that that are deemed too dangerous or 'too far'.
+
+Skrellian space has a similar stance as most Solgov worlds. However culturally genetic modifications are more seen for practical use in work and life - anything cosmetic is often very low key, such as pigment changes, head-tail alterations or at most, a tail or two. 
+
+Yet for the Dominion, genetic splicing is banned all together for anything that's not agricultural or livestock. While there are some recorded exceptions for those suffering from a hereditary disease. Any practical or cosmetic alterations outright defy the Unity's tenets. 
+
 ## How Expensive is it?
