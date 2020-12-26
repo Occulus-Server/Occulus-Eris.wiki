@@ -2,7 +2,8 @@
 ### The Independent Colony Coalition([[ICC]]):
 The ICC is less of a rebellion, more such a victim of circumstance. While politically jaded with Solgov, the ICC declared itself an independent entity just due to how far it's colonies are from the core system of Sol. With the prospect of navy or humanitarian aid weeks, if not months away in the event it's needed. The Coalition has a strained relationship with Solgov at best and is unofficially recognized by other states.
 
-## [[The Tajaran/Teshari Alliance]]: The Alliance between the Tajaran and Teshari species was good fortune born of cosmic circumstance. The chance of two sapient, highly social, pre-FTL species within such close proximity flies in the face of the Fermi Paradox, yet the circumstances of both species seem to be the anomoly, not the rule. 
+## [[The Tajaran/Teshari Alliance]]:
+The Alliance between the Tajaran and Teshari species was good fortune born of cosmic circumstance. The chance of two sapient, highly social, pre-FTL species within such close proximity flies in the face of the Fermi Paradox, yet the circumstances of both species seem to be the anomoly, not the rule. 
 
 In a galaxy of much larger neighbors of questionably matching ethics, both species formally came together as a strong shared-citizenship alliance. 
 ***
