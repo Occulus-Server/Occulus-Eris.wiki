@@ -6,7 +6,9 @@ The ICC is less of a rebellion, more such a victim of circumstance. While politi
 ***
 
 ## Political Blocs
+### Novozemye Republic Bloc(NZR) 
 
+### Prime Directive
 ***
 ## Minor Faiths
 ### The Children of Mekhane 
@@ -21,6 +23,5 @@ With the spread of Soul Crypts in the past two decades proving sapient minds can
 
 ### The Xenolife Archival Project:
 As all species expand out to claim new worlds and systems, new life will always be found. The XAP's goal is to document everything found, no matter who discovers it. While they do preserve some live samples, this itself is not their main goal.
-
 ***
 ## Criminal Syndicates 
