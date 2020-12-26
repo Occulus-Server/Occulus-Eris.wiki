@@ -14,3 +14,8 @@ Skrellian space has a similar stance as most Solgov worlds. However culturally g
 Yet for the Dominion, genetic splicing is banned all together for anything that's not agricultural or livestock. While there are some recorded exceptions for those suffering from a hereditary disease. Any practical or cosmetic alterations outright defy the Unity's tenets. 
 
 ## How Expensive is it?
+The past two centuries has made most cosmetic and performance splices affordable to the middle-class sapient with either small loans, or some savings. On the same scale as purchasing a used car today. With the lower, cheaper and easier end of them being much more affordable.
+
+Examples skin color or texture changes, hair color changes or minor cosmetic work. However on the other end of the spectrum are heavy modifications or custom body resleeves such as tauric lower halves or species transplants. 
+
+Mekhane's concerning rise in popularity and their tenets of body freedom have also thrown a wrench in body modification pricing. However legally their work is not approved or condoned by any medical board, as is their cruciforms. 
