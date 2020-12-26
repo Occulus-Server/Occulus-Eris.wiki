@@ -13,7 +13,14 @@ The ICC is less of a rebellion, more such a victim of circumstance. While politi
 ***
 
 ## Research Groups
+### The Lazarus Foundation:
+The Lazarus foundation is an independent, non-profit research trust that both donates, lobbies and conducts their own work into controversial research topics that they feel is a benefit to sapient life regardless of social barriers. Many accredited scientists openly show support or directly help for the foundation. 
 
+### Project Infolife:
+With the spread of Soul Crypts in the past two decades proving sapient minds can be converted to digital data, a small but vocal research lobbying firm sprung up with one goal in mind, to cross the barrier from body to digital living. However far-fetched this goal and those who support it, their main is still the Galaxy's harsh anti-forking laws.
+
+### The Xenolife Archival Project:
+As all species expand out to claim new worlds and systems, new life will always be found. The XAP's goal is to document everything found, no matter who discovers it. While they do preserve some live samples, this itself is not their main goal.
 
 ***
 ## Criminal Syndicates 
