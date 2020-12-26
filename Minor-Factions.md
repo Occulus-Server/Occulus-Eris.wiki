@@ -5,11 +5,15 @@ The ICC is less of a rebellion, more such a victim of circumstance. While politi
 ## [[The Tajaran/Teshari Alliance]]
 ***
 
+## Political Blocs
+
+***
 ## Minor Faiths
-### [[The Children of Mekhane]] 
+### The Children of Mekhane 
 ***
 
 ## Research Groups
+
 
 ***
 ## Criminal Syndicates 
