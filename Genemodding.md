@@ -9,7 +9,7 @@ However with the widescale use of Soulcrypt, custom-grown bodies as a solution f
 ## How Legal is it?
 The easy answer would be 'it depends where and what kind' however it's a much more complex topic than that. In Solgov space almost any genetic modification both practical and cosmetic is legally allowed. However most systems and worlds ban any splices that that are deemed too dangerous or 'too far'.
 
-Skrellian space has a similar stance as most Solgov worlds. However culturally genetic modifications are more seen for practical use in work and life - anything cosmetic is often very low key, such as pigment changes, head-tail alterations or at most, a tail or two. 
+Skrellian space has a similar stance as most Solgov worlds. However culturally genetic modifications are more seen for practical use in work and life - anything cosmetic is often very low key and 'tasteful' , such as pigment changes, head-tail alterations or at most, a tail or two. 
 
 Yet for the Dominion, genetic splicing is banned all together for anything that's not agricultural or livestock. While there are some recorded exceptions for those suffering from a hereditary disease. Any practical or cosmetic alterations outright defy the Unity's tenets. 
 
