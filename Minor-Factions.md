@@ -37,11 +37,13 @@ While on the front a 'legitimate' mining conglomerate, the LHMC is a host for al
 ### Twelve Rites:
 The cult of Mekhane is hardly a unified religious group, it's no surprise such a secretive transhumanist cult inspired much more violent splinter factions within itself. Named after the secret 12 trials or rites new 'crusaders' go through to be inducted, Twelve Rites is a terrorist and criminal faction that claims to see it's true enemy are the larger state bodies such as Solgov or the Dominion that must be confronted sooner rather than later. Mekhane spokes officials have declared no ties to Twelve Rites and happily excommunicate those who show sympathy to them. 
 
-### Qer'Gila
+### Qer'Gila:
 Write this Rock
 
-### The Luddites
+### The Luddites:
+
 A completely ironic, tongue-in-cheek name. The Luddites are a hacktivist group that make 'corrupt' corporations and governments their target for blackmail, exposure and network attacks. Taking claim for millions of credits in damage in the past few years, both Solgov and the Skrellian government are intent to root out what they claim are 'glorified terrorists'. 
 
-### The Redeemers
+### The Redeemers:
+
 Mockingly known as the Unathi's backyard extremists. The Redeemers are a relic of Moghes and the Unity's past bloody history - a warrior school that feels the Unity has lost it's way and become too accepting of The Unmaker's plots through other species. While they most often attack other states and corporations, they've been known to strike at Unathi communities and leaders they feel are 'less pious ' than is acceptable. 
