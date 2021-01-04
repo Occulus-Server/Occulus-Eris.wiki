@@ -18,6 +18,10 @@ Prime Directive is either seen as a humanity supremacist or ecological collectiv
 ***
 ## Minor Faiths
 ### The Children of Mekhane: 
+A transhumanist cult dedicated to immortality and welfare to all dressed in a latin and abrahamic motif, the Children of Mekhane were unheard of until a few years ago. Coming to impoverished and rural colonies and habitats offering food, shelter, medical aid, technical help, and immortality - all for free. While most viewed this with suspicion the cult grew very quickly into the popular movement it is now. However their 'miracle technology' is almost totally unexplained, even by their own members. This has lead the cult's medical devices and treatment being unapproved of by most major governments and medical boards as it's not gone past them, despite how much 'it just works'. 
+
+While many members are outright ignorant to just the cult's origins and resources. Those who were part of it's founding or trusted enough know of the wealthy circle of elites funding it, and it's bleeding edge R&D team. This and many other secrets of the cult they dare not reveal, if the stories of 'excommunicated' members are anything to go by.
+
 ***
 
 ## Research Groups
