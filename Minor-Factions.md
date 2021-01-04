@@ -38,7 +38,7 @@ While on the front a 'legitimate' mining conglomerate, the LHMC is a host for al
 The cult of Mekhane is hardly a unified religious group, it's no surprise such a secretive transhumanist cult inspired much more violent splinter factions within itself. Named after the secret 12 trials or rites new 'crusaders' go through to be inducted, Twelve Rites is a terrorist and criminal faction that claims to see it's true enemy are the larger state bodies such as Solgov or the Dominion that must be confronted sooner rather than later. Mekhane spokes officials have declared no ties to Twelve Rites and happily excommunicate those who show sympathy to them. 
 
 ### Qer'Gila:
-Write this Rock
+Translated to “Those That will Rule the Future” in Galcom, Qer'Gila is the long descendants of a 'lost' lineage from before Skrell even were space capable. Now a criminal empire most infamously known in Skrellian space, they've made recent attempts to get into other 'markets' in the galaxy regardless of who's in them. While wild rumors circulate just how much firepower they have, most of their 'distasteful' work is done by disposable and deniable contractors.
 
 ### The Luddites:
 
@@ -47,3 +47,7 @@ A completely ironic, tongue-in-cheek name. The Luddites are a hacktivist group t
 ### The Redeemers:
 
 Mockingly known as the Unathi's backyard extremists. The Redeemers are a relic of Moghes and the Unity's past bloody history - a warrior school that feels the Unity has lost it's way and become too accepting of The Unmaker's plots through other species. While they most often attack other states and corporations, they've been known to strike at Unathi communities and leaders they feel are 'less pious ' than is acceptable. 
+
+### Deepflare Security Solutions
+
+One of the Galaxy's most infamous firearm engineers, almost 90% of DSS' models are 'inspired' from other, more successful company's models. DSS' motto has often been refereed to as 'firepower over ergonomics' which heavily reflects their Vulpakin ownership. What's less known about DSS however is their undocumented gun deals with criminals, terrorists and the syndicate market. Not to mention their corporate espionage into other firearms companies.
