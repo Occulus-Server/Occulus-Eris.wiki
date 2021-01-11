@@ -10,5 +10,6 @@ Thankfully for all parties, and despite the new TTA's fears, humanity was not an
 The TTA in it's current position enjoys a very self-focused and neutral political position with it's neighbors. While no defense pacts have been formed with Humanity or the Skrell, relations with them are also pleasantly boring. Yet with inter-system technology and travel the TTA has grown into a trade and scientific exchange powerhouse, not only having unique resources within their borders that other species desire, but being one of the 'major three' who developed Bluespace travel unassisted.
 
 ## Citizenship Rights
+Today the TTA is a hybridization of both species pre-alliance government types and social habits. While the Teshari endured a globalized unification, and the Tajaran were a split of fifty or so nations, the TTA is a tiered representative republic much like Solgov today in a manner. Colonies, habitats and other exo-settlements elect representatives responsible for overseeing contact with the core worlds and electing representatives for larger scale politics such as entire planets or systems, while local policies are overseen by smaller, larger councils with more delegated duties. 
 
 ## Current Day
