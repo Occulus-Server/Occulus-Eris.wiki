@@ -21,6 +21,6 @@ Egalitarian as it is, the Unity is still a state theocracy with harsh restrictio
 * All life is created equally under the Unity's spirits, and must be treated as such. 
 
 ## Current Day
-Today the Unathi are the smallest type 2 species in the Galaxy, holding the smallest claimed territory and amount of systems and colonies. Their relations with the Skrell and their values make them easy neighbors. However the Dominion's light, or absent effort to curb or speak out against the Redeemer Sect has become less and less tolerated. Both Solgov and the Skrell putting pressure on The Dominion to clean up what's seen as backyard terrorists. 
+Today the Unathi are the smallest type 1.5 species in the Galaxy, holding the smallest claimed territory and amount of systems and colonies. Their relations with the Skrell and their values make them easy neighbors. However the Dominion's light, or absent effort to curb or speak out against the Redeemer Sect has become less and less tolerated. Both Solgov and the Skrell putting pressure on The Dominion to clean up what's seen as backyard terrorists. 
 ***
 *Credit for Unathi are they're written on Occulus goes to SirSiggles, Gloss and Ashturai who made all of these pages possible*
