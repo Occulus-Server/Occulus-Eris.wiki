@@ -20,7 +20,7 @@ Formalized officially in 2332, signed by every United Nations member and 59 inde
 One of the core branches of the federal power of Solgov, the Naval Branch is responsible for the mustering and organization of representing states and systems navies as they act in defense of each other and Solgov as a whole. Currently every nation, colony or state is mandated to draft 15% of it's armed forces to act and deploy on Solgov orders, such orders can range from anti-pirate activity or other peace keeping duties in humanity's mutual interest.
 
 ### Diplomatic Branch:
-The Diplomatic Branch of Solgov is responsible for both first contact policy and relations with pre-spaceflight species and relations with major type 2 species such as the Skrell, Unathi and Tajaran Alliance. While not originally within the scope of Solgov's founding constitution and needs, it soon became it's own official branch as humanity came in contact with more and more sapient peoples.
+The Diplomatic Branch of Solgov is responsible for both first contact policy and relations with pre-spaceflight species and relations with major type 1.5 species such as the Skrell, Unathi and Tajaran Alliance. While not originally within the scope of Solgov's founding constitution and needs, it soon became it's own official branch as humanity came in contact with more and more sapient peoples.
 
 ### Communications Branch:
 Strongly tied to the Naval Branch, the Comms Branch is responsible for the upkeep of humanity's Panoptinet and the official communications lines between systems and planets. While many anti-federalists suspect the Comms Branch to just be glorified spies watching it's own people, it's proven an invaluable department in keeping frontier colonies from becoming completely isolated.
