@@ -2,7 +2,9 @@
 The Tajaran/Teshari Alliance is so far the Galaxy's only inter-species state body, while other species such as the Skrell and Unathi enjoy a defense pact, the Alliance is a unified government with shared citizenship, rights, military and other legislative bodies.
 
 ## History
-Aptly shortened to the TTA, the Tajaran/Teshari Alliance began as a response to the two species still-independent governments that had made contact with each other two centuries prior developing their own advances in FTL travel and Bluespace. Much like early 1.5 
+Aptly shortened to the TTA, the Tajaran/Teshari Alliance began as a response to the two species still-independent governments that had made contact with each other two centuries prior developing their own advances in FTL travel and Bluespace. Much like other early 1.5 species the Tajaran and Teshari realized not only were they not alone in the galaxy - but they had very large neighbors. Panic had taken hold for weeks in the shared species' populace and government how to make contact with these species, or if it was even safe - or how long until they were discovered by what was out there anyways. While a defense pact seemed the natural conclusion to most, both species' highly social traits once again acted in their favor. The proposal to make contact with what would later be identified as the human federation of Solgov could only be done as a unified and prideful front, a united species that would either thrive or die together. 
+
+Thankfully for all parties, and despite the new TTA's fears, humanity was not an imperialistic or xenophobic species, today still relative neighbors that have given the TTA plenty of space in the Orion Spur to branch out.
 
 ## Diplomatic Ties
 
