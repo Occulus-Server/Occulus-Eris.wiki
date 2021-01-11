@@ -7,6 +7,7 @@ Aptly shortened to the TTA, the Tajaran/Teshari Alliance began as a response to 
 Thankfully for all parties, and despite the new TTA's fears, humanity was not an imperialistic or xenophobic species, today still relative neighbors that have given the TTA plenty of space in the Orion Spur to branch out.
 
 ## Diplomatic Ties
+The TTA in it's current position enjoys a very self-focused and neutral political position with it's neighbors. While no defense pacts have been formed with Humanity or the Skrell, relations with them are also pleasantly boring. Yet with inter-system technology and travel the TTA has grown into a trade and scientific exchange powerhouse, not only having unique resources within their borders that other species desire, but being one of the 'major three' who developed Bluespace travel unassisted.
 
 ## Citizenship Rights
 
