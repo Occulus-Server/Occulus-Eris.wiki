@@ -1,4 +1,4 @@
-It's a big galaxy, and while Fermi's paradox has been more or less answered by the sheer vastness of space and a lack of FTL capability until Bluespace came along. Not every species however has gotten to type 2 status or has major political influence.
+It's a big galaxy, and while Fermi's paradox has been more or less answered by the sheer vastness of space and a lack of FTL capability until Bluespace came along. Not every species however has gotten to type 1.5 status or has major political influence.
 
 ## [[Humanity]] 
 A species tracing it's origins back to the planet Terra in the Sol system, humanity is one of the most genetically varied species seen by galactic society occupying both hospitable and completely inhospitable planets with help from both technological and genetic modification progress. Humanity is 'united' by one federation unofficially nicknamed Solgov represented by humanity's colonies, claimed planets and aerosat habitats. However recently a smaller political bloc of the furthermost territories has seceded claiming to be too far from Solgov's protection but expected to contribute taxes and military support all the same.  
