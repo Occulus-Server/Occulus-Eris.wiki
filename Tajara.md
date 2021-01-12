@@ -1,6 +1,6 @@
 ## Overview
 * **Species Type:** Sapient Humanoid Mammal
-* **Population:** ~15 Billion
+* **Population:** ~25 Billion
 * **Population Demographic Majority:** Genetically Modified Tajaran
 * **Common Language:** Siik'tajr
 * **Government Type:** Joint Representative Republic
@@ -15,7 +15,14 @@ Tajaran history is unique in the fact that unlike the majority of other sapient 
 
 From the roughly iron age all the way to the pre-nuclear age, Tajaran were known as a subsurface species that often made their homes underground using both wood and stone and effectively bunkered up during the long winters, being much more surface active during the summers. Yet with advances in construction materials and heating efficiency did surface living year-round become probable, with transportation either being above-ground railways or below-ground highways. By the time the Tajaran as a species were ready for the universal barrier of space flight they were well aware they were not alone in the universe, radio signals from the 'Teshari across the Mecati-Stendarr had reached them and at the time; were gibberish. With not much at all to try and compare these signals with, translation was impossible. 
 
-With early flight models, satellites, and even two orbital space stations proving the species space-capable, The Tajaran governments embarked on what would be known as The Great Contact. By the 2100s(Year 1781 on the Tajaran calendar at the time) sending a colony ship to the closest planet to Merelar with high-power broadcast equipment to tell what were completely unknown aliens at the time 'we are here'. *WIP, get back to this after work*
+With early flight models, satellites, and even two orbital space stations proving the species space-capable, The Tajaran governments embarked on what would be known as The Great Contact. By the 2100s(Year 1781 on the Tajaran calendar at the time) sending a colony ship to the closest planet to Merelar, Nahar, with high-power broadcast equipment to tell what were completely unknown aliens at the time 'we are here' while also working on colonization of their two moons Haider and Maru. 
+
+Contact had come from the Teshari in the form of unmanned probes, clever as the Tajara were they made an effort to show a universally peaceful intents to the equipment demonstrating counting and shapes, offering flowers and food and even giving the probes a tour of what they had set up on 
+Nahar, even though they couldn't understand each other. The Teshari(and by extension Tajara) seeing as contact had officially been made and peaceful used the probe's arms to crudely draw the the pictogram of visiting. Sketching out onto parchment both stars, Merelar, Shekha and a boat-shaped vessel, as well as the rough look of the average Teshari.
+
+Ten years later after a pre-FTL voyage the Teshari had finally made contact officially with a research and military expedition. While a dubious and truly alien first contact, the broadcast-televised event with a still celebrated anniversary was a touching milestone in both species' history. That other life was so close and eager to be friends.
+
+Over the next two hundred years the groundwork to what would become the TTA was laid out, if unintentionally. While it took time for both species to adjust to a new life and translate each other's languages, not to mention the vastness of space between Merelar and Shekha, joint colonization and research into space travel, communication, military developments and finally Bluespace and FTL bonded the two species that almost seemed made for each other. Yet even with a successful deployment of their own Bluespace gates both species were once again reminded [they were not alone.](https://github.com/Occulus-Server/Occulus-Eris/wiki/The-Tajaran-Teshari-Alliance)
 
 ## Society
 funni clown man
