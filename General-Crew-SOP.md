@@ -57,10 +57,35 @@ Every company or person representing a company has basic obligations in their, o
 
 * The CEV Nothern Light belongs only to the board of directors. The board consists of all command-level personnel.
 * The Current acting captain is the highest authority within the ship/station. Per contract all inhabitants of the Northern Light agree to follow the captain's orders.
-* The Captain may not withdraw from this contract unilaterially, except in the case of wide-scale mutiny.
-* In the event of incapacitation or death, the First Officer is to take over for the captain. If there is no first officer all present board members (Heads of Staff) may vote to promote an acting captain from amoungst themselves.
+* The Captain may not withdraw from this contract unilaterally, except in the case of wide-scale mutiny.
+* In the event of incapacitation or death, the First Officer is to take over for the captain. If there is no first officer all present board members (Heads of Staff) may vote to promote an acting captain from amongst themselves.
 
-*
+### Aegis Security Obligations
+* The Captain may order Aegis troops to solve any task with approval from the CAS Commander or Gunnery Sergeant;
+* Any troublemaker should be arrested using non-lethal equipment. Lethal force may be used if there is a life-threatening hazard to operatives or civilians, in an emergency situation (i.e. Code Red), or if directly ordered by a Head or the Captain.
+
+### Nanotrasen Medical Care and R&D Obligations
+* Nanotrasen is responsible for the health of the crew. Nanotrasen is obligated to provide essential medical care to the rest of the crew free of charge.
+
+### Einstein Engineering Solutions Obligations
+* To maintain atmospheric conditions at Terran Standard or a safe equivalent on all inhabited portions of the ship.
+* To provide sufficient power to all segments of the vessel.
+* To ensure that propulsion systems maintain operational.
+* To repair structural damage to any department
+
+### Free Trade Union Obligations
+* The Union is expected to provide all necessary material support requested by other departmental heads at a reasonable cost.
+* The Union is expected to protect the assets of the facility as a whole, with reasonable expectations.
+* The Union is expected to comply with all legal requests made by Aegis, The Captain, and the Board of Directors.
+
+### Club Obligations
+* All equipment within The Club are property of The Board.
+* All Club Staff are expected to maintain a clean, safe environment for themselves and their patrons.
+
+### Mekhane Obligations
+* Church Custodians will maintain a clean, safe environment in the public areas of the facility.
+* The Church will provide biomass to medical for the purpose of revival without charge.
+* The Church will provide mutual aid to the facility as a whole in event of an emergency.
 
 ## Alert Levels and Their Meaning:
 The Northern Light uses a standard color-coded alert system as used across most installations and vessels in the galaxy, following Solgov workplace safety guidelines - any look at a fire alarm, or habitat lighting should inform you at what level of alert your ship is at and how to respond.
