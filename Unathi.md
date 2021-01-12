@@ -8,7 +8,7 @@
 Unathi are a tall reptilian race from Moghes, and the center of both the Moghes Dominion and its guiding religion, the Unity. The Unathi have carved a place for themselves through faith and diplomacy, though escalating conflicts with the extremist Redeemer sect of the Unity have given pause to the Dominion's once-meteoric rise.
 
 ## Biology
-Unathi typically average in height at 6'7''(204cm) in males and 6'4'' (199cm) in females. They are bipedal and possess many features archetypical to reptiles, including cold-bloodness. Their heavy-set builds (250 kg to 350) and thick skeletons and protective scutes lend them some extra resilience, but limit their mobility.
+Unathi typically average in height at 6'11''(204cm) in males and 6'7'' (199cm) in females. They are bipedal and possess many features archetypical to reptiles, including cold-bloodness. Their heavy-set builds (250 kg to 350) and thick skeletons and protective scutes lend them some extra resilience, but limit their mobility.
 
 The Unathi lifecycle is similar to many other reptilian species, as they lay eggs rather than giving live birth to their young. The Unathi lifespan is paced more slowly than average, with adulthood being reached around 32 Sol Standard years and most living into their early 200's.
 
