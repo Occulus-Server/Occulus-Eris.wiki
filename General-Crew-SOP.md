@@ -8,8 +8,8 @@ This section outlines the rights and duties of command staff, being the joint ow
 * Organizational heads may choose to back out of The Contract. However in doing so they understand that all members of their department are no longer considered crew.
 * The Captain or his representative may not legally assign personnel to organizations on board without the approval of the relevant organizational head
 
-## Your Basic Rights as a Crewmember:
-As a Northern Light crewman, or one of it’s many third party contractors you’re entitled to many unquestionable rights, to remind you of them…
+## Your Basic Rights as a Crewmember or Inhabitant:
+As a Northern Light crewman/inhabitant, or one of it’s many third party contractors you’re entitled to many unquestionable rights, to remind you of them…
 * Whatever civil rights your citizenship to a governing entity allows.
 * May store and bear handguns, long-arms, or energy weapons and any kind of nonlethal munitions.
 * Conduct business which is not inconsistent with their contract, and is not connected with selling other inhabitant’s or organization's property.
