@@ -1,4 +1,4 @@
-## Welcome aboard
+## Welcome Aboard
 and thank you for choosing the CEV Northern Light to dedicate your skills and passion to in our effort to explore where no being has before. Please take a few minutes to read this document and our attached [Regulations](https://github.com/Occulus-Server/Occulus-Eris/wiki/Northern-Light-Regulations) to make your stay as comfortable and safe as possible. In this document we'll go over your rights and liberties and responsiblities as a crew aboard the Northern Light.
 
 ## Rights of Command Staff
