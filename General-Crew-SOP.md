@@ -1,15 +1,66 @@
 ## Welcome aboard
 and thank you for choosing the CEV Northern Light to dedicate your skills and passion to in our effort to explore where no being has before. Please take a few minutes to read this document and our attached [Regulations](https://github.com/Occulus-Server/Occulus-Eris/wiki/Northern-Light-Regulations) to make your stay as comfortable and safe as possible. In this document we'll go over your rights and liberties and responsiblities as a crew aboard the Northern Light.
 
+## Rights of Command Staff
+This section outlines the rights and duties of command staff, being the joint owners of the Northern Light.
+* Neither the Captain nor his representative can make changes to this contract
+* Organizational heads may refuse orders from the captain with sufficient legal, moral, or ethical grounds to do so without breaking The Contract.
+* Organizational heads may choose to back out of The Contract. However in doing so they understand that all members of their department are no longer considered crew.
+* The Captain or his representative may not legally assign personnel to organizations on board without the approval of the relevant organizational head
+
 ## Your Basic Rights as a Crewmember:
 As a Northern Light crewman, or one of it’s many third party contractors you’re entitled to many unquestionable rights, to remind you of them…
 * Whatever civil rights your citizenship to a governing entity allows.
-* May store and bear handguns, longarms, or energy weapons and any kind of nonlethal munitions.
+* May store and bear handguns, long-arms, or energy weapons and any kind of nonlethal munitions.
 * Conduct business which is not inconsistent with their contract, and is not connected with selling other inhabitant’s or organization's property.
 * Protect themselves and any other inhabitant in case of immediate risk of loss of life or severe bodily harm.
 * Appropriate everything found within uninhabited sections of the vessel, if it is not the property of any inhabitant or organization on board.
 
 While most of these explain themselves. What defines a personal defense weapon will be clarified later.
+
+### The Rights of Aegis Security
+* All equipment within the security department is the property of Aegis, and may only be dispensed with approval from the Marshal or Gunnery Sergent.
+* Aegis has the right to refuse to follow an order that may place the lives of Aegis Operatives in unreasonable danger.
+* Aegis has the right to refuse to follow an order that may place legal liability on Aegis Security as a whole.
+
+### The Rights of Nanotrasen Medical Care and Research
+* Any inventions which are created aboard Northern Light belong only to Nanotrasen. Nanotrasen staff may sell them to the ship's inhabitants if deemed necessary.
+* All equipment within the bounds of the medical and science departments (outside of personal property) are considered property of Nanotrasen.
+* Nanotrasen may freely sell steroids, prostheses, bionics, nonessential surgical treatments, and any medical supplies outside of necessary medical care at their discretion.
+* Shuttle â€œVasily Dokuchaevâ€ is owned by Nanotrasen.
+
+### The Rights of Einstein Engineering Solutions
+* Einstein Engines is permitted full autonomy within their department to modify and improve the equipment of the vessal as they see fit, so long as they do not endanger the rest of the crew.
+* All equipment within engineering is the sole property of Einstein Engines. This includes the maintenance tunnels around the Engineering department.
+* Einstein Engine personnel have the right to refuse repairs if doing so would risk their life or livelihood.
+* Einstein engine personnel is to be granted access to any area that has significant damage to structure, atmospheric integrity, or power-nets.
+* Einstein engines may charge for purely cosmetic or nonessential work at their discretion.
+
+### The Rights of the Free Trade Union
+* All materials and objects obtained on any asteroid, derelict, or within the cargo bay are the sole property of the Guild Merchant.
+* All Union Techs in the facility are employed directly by the Union board.
+* All exports and imports of material goods to the facility are to go through the Union.
+* The Mining Barge, the Hulk, is owned by the Union
+
+### The Rights of The Club
+* All funds and goods within the service account are direct property of the Club Manager.
+* The Club Workers reserve the right to refuse service for any reason.
+* The Club Manager has the exclusive right to dismiss his employees.
+
+### The Rights of Mekhane
+* All equipment and goods within the Church are the sole property of the church.
+* The Church may practice any rites and rituals they see fit within the bounds of the church, so long as all participants are both willing and of sound mind.
+* The Church has the exclusive right to provide asylum.
+
+## Basic Obligations
+Every company or person representing a company has basic obligations in their, or their company's contract. Refusal to follow these obligations will be seen as severing of the contract with the Northern Light Command Board.
+
+* The CEV Nothern Light belongs only to the board of directors. The board consists of all command-level personnel.
+* The Current acting captain is the highest authority within the ship/station. Per contract all inhabitants of the Northern Light agree to follow the captain's orders.
+* The Captain may not withdraw from this contract unilaterially, except in the case of wide-scale mutiny.
+* In the event of incapacitation or death, the First Officer is to take over for the captain. If there is no first officer all present board members (Heads of Staff) may vote to promote an acting captain from amoungst themselves.
+
+*
 
 ## Alert Levels and Their Meaning:
 The Northern Light uses a standard color-coded alert system as used across most installations and vessels in the galaxy, following Solgov workplace safety guidelines - any look at a fire alarm, or habitat lighting should inform you at what level of alert your ship is at and how to respond.
