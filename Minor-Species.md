@@ -2,6 +2,6 @@ Not every species was fortunate or developed enough to reach FTL standards befor
 
 ## [[Vulpkanin]] 
 
-## [[Sergals/Nevreans]] 
+## [[Sergals]], [[Nevrean]]
 
 ## [[Zorren]] 
