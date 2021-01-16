@@ -21,3 +21,5 @@ Much like their home, the Vulpkanin people soon industrialized other habitable-l
 
 ## Current Day
 Today the Vulpkanin are a minority species that make up a large part of the Skrell's labor market and external trade market, while having a limited self defense military with equipment on loan from the Skrellian Fleets, they're seen by large as consumers with little regard for checked growth or astro-ecological concerns with a proud, smug stereotype of their culture, heritage and metalworking art.
+
+One of the most unique parts of Vulpkanin culture is their affinity for small metal artworks called ‘Casts’. Casts are (often hand-forged) pieces of metal combined to make some sort of statue, sculpture, shape, or abstract form. Due to the abundant quantity of heavy metals on the Vulpkanin homeworld, Casts made, and continue to make up, the majority of unique Vulpkanin creations. Typically, they’re small enough to fit in the palm of one’s hand, but there is no hard limit on what size a Cast can be.
