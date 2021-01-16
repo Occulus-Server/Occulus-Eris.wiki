@@ -11,7 +11,8 @@ While next to nothing is known about Bluespace, early study into it has always l
 
 Finally, the strongest argument for the buffer state hypothesis has been the aptly named 'Schrodinger's Box' prototype unveiled by Bodrich Labs. Demonstrating a high-tech crate that had a disassembled automobile stored within - a feat that would take far more space than one box, before all the parts were removed in the same condition as they went in. A cat however was not used for this demo.
 
-## Is it dangerous?
-Yes.
+## Is it Dangerous?
+Yes. Bluespace is well known to completely disintegrate carbon life that's put in it's state without the proper protection, it's suggested that the state of Bluespace emits an unknown and very deadly spectrum of radiation. What's more concerning have been remote control probe missions into Bluespace tears, contact always being lost within minutes and what data that is collected is always corrupted. Bluespace experiments have also been known to invoke a sense of dread, or unease in researchers during and after tests - this being named 'The Hume Effect' after doctor Nicole Hume, parapsychologist.
 
 ## what's next for Bluespace?
+No one knows, between how little is known about this physics conundrum and what strange laws it seems to possess, some experts claiming Bluespace might never fully be explored or explained by science.
