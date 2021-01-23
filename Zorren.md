@@ -1,5 +1,5 @@
 ## Overview
-* **Species Type:** Sapient Canine Humanoid
+* **Species Type:** Sapient Canine-Humanoid Mammal
 * **Population:** ~4 Billion
 * **Population Demographic Majority:** Genetically Modified Zorren
 * **Common Language:** Galcom/Solcom
