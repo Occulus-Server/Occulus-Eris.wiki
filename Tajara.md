@@ -1,5 +1,5 @@
 ## Overview
-* **Species Type:** Sapient Humanoid Mammal
+* **Species Type:** Sapient Feline-Humanoid Mammal
 * **Population:** ~25 Billion
 * **Population Demographic Majority:** Genetically Modified Tajaran
 * **Common Language:** Siik'tajr
