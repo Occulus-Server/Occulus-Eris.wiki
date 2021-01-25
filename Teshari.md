@@ -32,3 +32,7 @@ Much like the Tajaran, the Teshari are a highly social, pack-based species that'
 
 ## Current Day
 While the Tajaran make up more of the military and scientific community of their joint republic, the Teshari are very much the "face" of it in both external and internal politics. While their small stature sometimes make them hard to take seriously in intergalactic affairs, they still are quite proud of reaching an equal foothold to at least two other FTL-capable species.
+
+
+***
+*Credit for Teshari go to Ashturi and Gloss, who wrote all of this source material I merely put into wiki format.* 
