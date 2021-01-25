@@ -25,7 +25,8 @@ While curious, war and hardship made the Teshari cautious. their first long-term
 
 Fearing the Tajaran people had grown paranoid with only a remote probe to communicate with; poorly at that. The small team of scientists and their escort were met with open arms yet again. A historical anniversary still celebrated today by the combined people.
 
-*almost done, finish this later*
+With both species proven to be space capable and strong allies, the foundation for what would become the TTA was established in the Mecati-Stendarr system with both the Tajaran and Teshari colonizing their binary star system. Yet as the question to what other systems held and their own joint venture into Bluespace. Both discovered that once again [they were not alone.](https://github.com/Occulus-Server/Occulus-Eris/wiki/The-Tajaran-Teshari-Alliance)
+
 ## Society
 
 ## Current Day
