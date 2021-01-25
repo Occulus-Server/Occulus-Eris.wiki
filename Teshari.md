@@ -28,5 +28,6 @@ Fearing the Tajaran people had grown paranoid with only a remote probe to commun
 With both species proven to be space capable and strong allies, the foundation for what would become the TTA was established in the Mecati-Stendarr system with both the Tajaran and Teshari colonizing their binary star system. Yet as the question to what other systems held and their own joint venture into Bluespace. Both discovered that once again [they were not alone.](https://github.com/Occulus-Server/Occulus-Eris/wiki/The-Tajaran-Teshari-Alliance)
 
 ## Society
+Much like the Tajaran, the Teshari are a highly social, pack-based species that's thrived through teamwork and tool usage. However the Teshari by today's standards are quite conservative and collective. Much more focused on they, and the Tajaran's species welfare as a whole in a much greater galaxy. Their naturally shorter lifespan and high reproductive rates also have encouraged a much more brisk-minded view of politics and policies. A mindset that's both helped and hindered the TTA as a whole.
 
 ## Current Day
