@@ -31,3 +31,4 @@ With both species proven to be space capable and strong allies, the foundation f
 Much like the Tajaran, the Teshari are a highly social, pack-based species that's thrived through teamwork and tool usage. However the Teshari by today's standards are quite conservative and collective. Much more focused on they, and the Tajaran's species welfare as a whole in a much greater galaxy. Their naturally shorter lifespan and high reproductive rates also have encouraged a much more brisk-minded view of politics and policies. A mindset that's both helped and hindered the TTA as a whole.
 
 ## Current Day
+While the Tajaran make up more of the military and scientific community of their joint republic, the Teshari are very much the "face" of it in both external and internal politics. While their small stature sometimes make them hard to take seriously in intergalactic affairs, they still are quite proud of reaching an equal foothold to at least two other FTL-capable species.
