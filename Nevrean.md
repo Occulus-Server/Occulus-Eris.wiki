@@ -12,6 +12,10 @@ Typically Neverean standing from 4' to 5.5' feet tall with bright plumage that m
 
 Xeno-anthropologists have suggested the slim chance of the garden world Tal developing not one, but two sapient species is related to it's statistical anomaly of being a high-oxygen arboreal world with a large amount of predators. Forcing species to adapt to tool use, hunting and social survival mentality.
 
-## History
+## Pre-contact History
+Before contact with the Solgov Federation, the Neverean were a roughly per-industrial species mildly more advanced than their Sergal neighbors. While ignorant of each other's existence, the Neverean had made more advances in gunpowder firearms, mathematics and even crude telegraph. Much like the Sergals however, the Neverean were not a unified species. Instead a mix of territories and governments that ranged from crude monarchies to republics. While uncommon, armed conflict between these states had a historic precedence.
+
+## Post-contact History
+
 
 ## Current Day
