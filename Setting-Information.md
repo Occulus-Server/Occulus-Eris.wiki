@@ -5,4 +5,5 @@ All of the information about the Occulus server's setting, in one easy place.
 [[The State of the Galaxy]]<br>
 [[Timeline]]<br>
 [[Factions and Species]]<br>
-[[Known Threats]]
+[[Known Threats]]<br>
+[[Galactic Territories Map]]
