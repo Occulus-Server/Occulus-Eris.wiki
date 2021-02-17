@@ -41,7 +41,7 @@ While on the front a 'legitimate' mining conglomerate, the LHMC is a host for al
 ### Twelve Rites:
 The cult of Mekhane is hardly a unified religious group, it's no surprise such a secretive transhumanist cult inspired much more violent splinter factions within itself. Named after the secret 12 trials or rites new 'crusaders' go through to be inducted, Twelve Rites is a terrorist and criminal faction that claims to see it's true enemy are the larger state bodies such as Solgov or the Dominion that must be confronted sooner rather than later. Mekhane spokes officials have declared no ties to Twelve Rites and happily excommunicate those who show sympathy to them. 
 
-### Qer'Gila:
+### Qerr'Gila:
 Translated to “Those That will Rule the Future” in Galcom, Qer'Gila is the long descendants of a 'lost' lineage from before Skrell even were space capable. Now a criminal empire most infamously known in Skrellian space, they've made recent attempts to get into other 'markets' in the galaxy regardless of who's in them. While wild rumors circulate just how much firepower they have, most of their 'distasteful' work is done by disposable and deniable contractors.
 
 ### The Luddites:
