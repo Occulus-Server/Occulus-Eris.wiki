@@ -10,10 +10,20 @@ The Skrellian Interest League formed out of the varying bloodlines of the Qerr-K
 
 The Skrellian Diplomatic Fleet however was a product of contact with the Unathi. Having no prior engagement, or even inkling other life existed, the SDF grew out of a scientific and military detachment meant to try and make peaceful contact with the Unathi. Met with overwhelming success in the form of a defense pact, the SDF soon grew in skrellpower and funding to become the SIL's foreign powers branch responsible for first contact and external naval affairs.
 
-## Society
-
 ## Military
+The Skrellian military doctrine tends to favor avoiding fighting altogether through the usage of whatever means necessary, closely followed by pre-emptive strikes and precise, small-scale warfare. Spies, assassins and counterintelligence are still highly regarded, and the Skrell’s strongest tools of warfare. And while the SDF’s Patrol Fleet is laughably small, it is because each system keeps its own personal defense Force. Its military is thus decentralized, scattered over Skrellian (and in some cases null) space.
+
+The Skrell military structure is also divided into small teams, fragments, most commonly ranging between 5-50 members, which then form into spearheads. fragments expect their members to trust their members as much as they can, and while tensions between fragments do flare up, the fragment’s own members tend to be one of the most mutually trusting parts of Skrell society.
 
 ## Castes
+The caste system has been present in Skrell society since the middle ages. While at first a rigid system, it has gone through many revisions and “revolutions”, and currently exists in various, occasionally differing versions of itself. 
+
+* Qerr-Katish(High Caste):
+* Malish-Katish(Caste of the Mind):
+* Kanin-Katish(Caste of the Builder):
+* Talum-Katish(Caste of the Artist):
+* Raskinta-Katish(Caste of Warriors):
+* Yxian-Katish(Caste of None):
 
 ## Current Day
+ALMOST DONE
