@@ -29,4 +29,4 @@ The caste system has been present in Skrell society since the middle ages. While
 Today it's nearly undisputed the Skrell are the majority power of the known Galaxy with only the Solarian people coming second. However outside culture contact has caused a worrying erosion in Skrellian values that have stood for centuries since the revolt on the Qerr’Glia. Giving the SIL cause on just how much control they really have.
 
 ***
-*Credit for Skrell goes to Rock, who put so much effort into the Skrell. *
+*Credit for Skrell goes to Rock, who put so much effort into the Skrell.*
