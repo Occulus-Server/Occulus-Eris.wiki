@@ -18,12 +18,12 @@ The Skrell military structure is also divided into small teams, fragments, most 
 ## Castes
 The caste system has been present in Skrell society since the middle ages. While at first a rigid system, it has gone through many revisions and “revolutions”, and currently exists in various, occasionally differing versions of itself. 
 
-* Qerr-Katish(High Caste):
-* Malish-Katish(Caste of the Mind):
-* Kanin-Katish(Caste of the Builder):
-* Talum-Katish(Caste of the Artist):
-* Raskinta-Katish(Caste of Warriors):
-* Yxian-Katish(Caste of None):
+* Qerr-Katish(High Caste): The effective ruling caste of Skrell society, the Qerr are made up of dozens of bloodlines that are entrenched in positions of financial and political power all across the Skrell territories. The Qerr caste is regarded as the the most cutthroat caste within Skrell society with competition for power and control is endless and often deadly.
+* Malish-Katish(Caste of the Mind): The Malish Caste are known as the leaders in Skrellian scientific minds and often regarded as the brightest in the galaxy to other species, credited with the discovery of Bluespace for the Skrell centuries ago. The advanced life of the Skrellian people stems from the clans within Malish.
+* Kanin-Katish(Caste of the Builder): The Kanin caste oversees a large amount of the Skrell's colonization efforts, the bright minds within the caste experts in life support, materials science, spacecraft, bluespace drives and other nessecities that support extra-planet life.
+* Talum-Katish(Caste of the Artist): A minor caste within Skrellian society. The Talum is a caste of bloodlines proud of their contributions to Skrellian culture. Years of art, music, holofilms and fashion stem from the passionate souls of the Talum.
+* Raskinta-Katish(Caste of Warriors): Despite the Skrell's bloody history, the caste of Raskinta saw very little impact on Skrell society until the age of inter-system exploration and contact with the Unathi. Now the key figures of the SDF. The Raskinta caste bloodlines are regarded as the Skrell's brightest and most cunning naval and diplomatic minds.
+* Yxian-Katish(Caste of None): **ROCK WRITE THIS EEEEEE**
 
 ## Current Day
-ALMOST DONE
+Today it's nearly undisputed the Skrell are the majority power of the known Galaxy with only the Solarian people coming second. However outside culture contact has caused a worrying erosion in Skrellian values that have stood for centuries since the revolt on the Qerr’Glia. Giving the SIL cause on just how much control they really have.
