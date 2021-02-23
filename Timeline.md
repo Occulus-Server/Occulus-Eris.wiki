@@ -19,8 +19,8 @@ The history of the Galaxy is far to extensive and complex to all be properly rec
 * **~1800 AD -** Malish-Katish Physicists hypothesize a quantum subspace, later known as Bluespace.
 * **~1850 AD -** First Skrellian Bluespace travel.
 * **~1970 AD -** Teshari invest as many resources and minds as they can into spaceflight, to stave off overpopulation crisis.
-* **~1990 AD -** Dominion work into space travel begins, but quickly reaches hurdles.
-* **~1980 AD -** Skrell make contact with Unathi, trading technology and knowledge for a binding defense pact.
+* **~1980 AD -** Dominion work into space travel begins, but quickly reaches hurdles.
+* **~1990 AD -** Skrell make contact with Unathi, trading technology and knowledge for a binding defense pact.
 
 ### 2000 AD - Current Day
 * **~2050 AD -** Humanity seriously invests in space flight to preserve the species.
