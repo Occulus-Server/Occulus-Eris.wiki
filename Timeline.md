@@ -10,4 +10,6 @@ The history of the Galaxy is far to extensive and complex to all be properly rec
 
 ### 2000 AD - Current Day
 * **1/7/2419:** The Northern Light Crashes onto Virgo Prime
+* **8/5/2419:** The Northern Light is sold as it's own private exploration vessel with millions invested by wealthy citizens or companys
+* **12/19/2419:** The Northern Light's Maiden Voyage
  
