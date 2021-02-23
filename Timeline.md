@@ -13,9 +13,12 @@ The history of the Galaxy is far to extensive and complex to all be properly rec
 
 ### 0 AD - 2000 AD
 * **~200 AD -**Teshari people migrate across Shekha.
+* **~1300 AD -**Teshari Age of Sorrow begins
+* **~1350 AD -**Teshari Age of Sorrow Ends
 * **~1600 AD -** First recorded Skrellian space flight project to prevent further ecological decay.
 * **~1800 AD -** Malish-Katish Physicists hypothesize a quantum subspace, later known as Bluespace.
-* **~1850 AD -** First Skrellian Bluespace travel. 
+* **~1850 AD -** First Skrellian Bluespace travel.
+* **~1970 AD -** Teshari invest as many resources and minds as they can into spaceflight, to stave off overpopulation crisis.
 * **~1990 AD -** Dominion work into space travel begins, but quickly reaches hurdles.
 * **~1980 AD -** Skrell make contact with Unathi, trading technology and knowledge for a binding defense pact.
 
