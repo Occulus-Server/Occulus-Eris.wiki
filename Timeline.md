@@ -3,13 +3,16 @@ The history of the Galaxy is far to extensive and complex to all be properly rec
 
 ### -10,000 BC - 0 AD
 * **??? to 10,000 BC -** Carbon dating on some one-star drones show them to be at least older than human history.
-* **~5000 BC -** Skrell primitive society begins first steps of intelligence
-* **~1000 BC -** Theorized emergence of the Unathi Unity
-* **~450 BC -** Theorized Founding of the Unathi Dominion
-* **~200 BC -** Qerr’Glia bloodline is overthrown, decentralizing Skrellian society into castes
+* **~5000 BC -** Skrell primitive society begins first steps of intelligence.
+* **~1000 BC -** Theorized emergence of the Unathi Unity.
+* **~450 BC -** Theorized Founding of the Unathi Dominion.
+* **~200 BC -** Qerr’Glia bloodline is overthrown, decentralizing Skrellian society into castes.
 
 ### 0 AD - 2000 AD
-* **~1980 AD -** Skrell make contact with Unathi, trading technology for a binding defense pact
+* **~1600 AD -** First recorded Skrellian space flight project to prevent further ecological decay.
+* **~1800 AD -** Malish-Katish Physicists hypothesize a quantum subspace, later known as Bluespace.
+* **~1850 AD -** First Skrellian Bluespace travel. 
+* **~1980 AD -** Skrell make contact with Unathi, trading technology for a binding defense pact.
 
 ### 2000 AD - Current Day
 * **2175 AD -** Humanity Inhabits all of Sol's inner system
