@@ -32,7 +32,14 @@ The history of the Galaxy is far to extensive and complex to all be properly rec
 * **2220 AD -** Humanity begins the BSG Construction project between Sol and Tau Ceti.
 * **2270 AD -** Humanity's first BSG is completed successfully transports a bottle of spirits at FTL speeds.
 * **~2300 AD -** Tajaran and Teshari begin discoveries and applications of Bluespace.
+* **2328 AD -** Skrellian first contact forces foundation of Solgov.
+* **~2340 AD -** Humanity's firs t contact with the Zorren.
 * **~2350 AD -** Tajaran and Teshari discover humanity, form the TTA to make first contact.
+* **~2351 AD -** Skrellian first contact with the Vulpkanin.
+* **~2360 AD -** The antelope Incident forces first contact with the Sergal and Nevrean.
+* **~2370 AD -** First known record of the Church of Mekhane.
+* **2391 AD -** ICC forms after the Proxima Centauri Famine Crisis.
+* **2399 AD -** Church of Mekhane turns from an obscure cult to a more publicly known entity.
 * **1/7/2419 AD -** The Northern Light Crashes onto Virgo Prime.
 * **8/5/2419 AD -** The Northern Light is sold as it's own private exploration vessel with millions invested by wealthy citizens or company's.
 * **12/19/2419 AD -** The Northern Light's Maiden Voyage.
