@@ -43,6 +43,7 @@ The history of the Galaxy is far to extensive and complex to all be properly rec
 * **~2351 AD -** Skrellian first contact with the Vulpkanin.
 * **~2360 AD -** The Antelope Incident forces first contact with the Sergal and Nevrean.
 * **~2370 AD -** First known record of the Church of Mekhane.
+* **2372 AD -** First human test of Soulcrypts.
 * **2391 AD -** ICC forms after the Proxima Centauri Famine Crisis.
 * **2399 AD -** Church of Mekhane turns from an obscure cult to a more publicly known entity.
 * **1/7/2419 AD -** The Northern Light Crashes onto Virgo Prime.
