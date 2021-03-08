@@ -1,7 +1,7 @@
 For everything you need to know about your relevant job choice.
 
 ## CEV Northern Light Command
-[[Command SOP]]
+[[Command SOP]]<br>
 [[CAPRICE AI Protocol]] 
 ## Cobalt Aegis Security
 [[Aegis 101 - By Jamini]]<br>
