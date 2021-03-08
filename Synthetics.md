@@ -7,8 +7,7 @@ The concept and execution of partial cyborgs pre-dates genetic modification and 
 ## Classifications of Synthetic
 While synthetics come in all sorts of shapes, sizes, materials and models, the easiest way to classify synthetics be they of organic or AI origins is in two ways, **Lawed** or **Unlawed**.
 
-### Lawed:
-synthetic bodies are always full conversion bodies, most often heavy, tank-like frames designed for heavy duty construction work, network security, search and rescue, firefighting or other such applications. These bodies often have built-in neural inhibitors to enforce or prevent certain behaviors. While to many this is classified as cruelty and slavery. To corporate or government entities it's a perfectly reasonable condition to inhabiting an employee in a heavy-duty combat or industrial body that often has near-root access to their networks.
+**Lawed**, or law-bound synthetic bodies are always full conversion bodies, most often heavy, tank-like frames designed for heavy duty construction work, network security, search and rescue, firefighting or other such applications. These bodies often have built-in neural inhibitors to enforce or prevent certain behaviors. While to many this is classified as cruelty and slavery. To corporate or government entities it's a perfectly reasonable condition to inhabiting an employee in a heavy-duty combat or industrial body that often has near-root access to their networks.
 
 **Unlawed** synthetic bodies also come in many forms, though most often either bipedal or tauric in nature. Made of more lightweight materials and not designed for heavy strain, these bodies are almost always personal property and are legally as such. Lacking the tools, network access, durability and easy maintenance of law-bound work shells. However this leaves them open to a wider range of personal aesthetic freedoms.
 
