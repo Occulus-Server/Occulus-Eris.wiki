@@ -56,3 +56,4 @@ A wonderful administration, Cadence is, as you can see, not really one for being
 When comparing CAPRICE scores to those from prior tests, you are looking for two things. Sudden, rapid changes. Or slow declines. Both of these indicate an AI that needs your treatment.
 
 ## In Closing
+Your AI is an employee much like you or I and unfortunately while given the means to be a very helpful, powerful tool - this makes them extremely vulnerable. The CAPRICE test was made in mind to help you troubleshoot the cause of AI malfunctions and hopefully how to correct them.
