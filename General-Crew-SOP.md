@@ -28,7 +28,7 @@ While most of these explain themselves. What defines a personal defense weapon w
 * All equipment within the bounds of the medical and science departments (outside of personal property) are considered property of Nanotrasen.
 * Nanotrasen may freely sell steroids, prostheses, bionics, nonessential surgical treatments, and any medical supplies outside of necessary medical care at their discretion.
 * All unknown technology, anomolies, and artifacts acquired by Nanotrasen on away missions are property of Nanotrasen. 
-* Shuttle â€œVasily Dokuchaevâ€ is owned by Nanotrasen.
+* Shuttle Vasily Dokuchaev is owned by Nanotrasen.
 
 ### The Rights of Einstein Engineering Solutions
 * Einstein Engines is permitted full autonomy within their department to modify and improve the equipment of the vessal as they see fit, so long as they do not endanger the rest of the crew.
