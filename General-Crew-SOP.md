@@ -27,6 +27,7 @@ While most of these explain themselves. What defines a personal defense weapon w
 * Any inventions which are created aboard Northern Light belong only to Nanotrasen. Nanotrasen staff may sell them to the ship's inhabitants if deemed necessary.
 * All equipment within the bounds of the medical and science departments (outside of personal property) are considered property of Nanotrasen.
 * Nanotrasen may freely sell steroids, prostheses, bionics, nonessential surgical treatments, and any medical supplies outside of necessary medical care at their discretion.
+* All unknown technology, anomolies, and artifacts acquired by Nanotrasen on away missions are property of Nanotrasen. 
 * Shuttle â€œVasily Dokuchaevâ€ is owned by Nanotrasen.
 
 ### The Rights of Einstein Engineering Solutions
@@ -37,7 +38,7 @@ While most of these explain themselves. What defines a personal defense weapon w
 * Einstein engines may charge for purely cosmetic or nonessential work at their discretion.
 
 ### The Rights of the Free Trade Union
-* All materials and objects obtained on any asteroid, derelict, or within the cargo bay are the sole property of the Guild Merchant.
+* All materials and objects obtained on any asteroid, derelict, or within the cargo bay are the sole property of the Guild Merchant. With exception to unknown technology, artifacts, and anomolies found by Nanotrasen.
 * All Union Techs in the facility are employed directly by the Union board.
 * All exports and imports of material goods to the facility are to go through the Union.
 * The Mining Barge, the Hulk, is owned by the Union
@@ -120,6 +121,7 @@ Unfortunately despite the salvage crew's best efforts and our security's contrac
 * It should be a ‘reasonable’ weapon for it’s purpose. I.E. you do not need anti-armor rifles or explosive weapons to deal with mutated pests.
 * Any device or tool that compromises or bypasses standard access requirements, secure communication channels or workplace structure without good reason. Should not be permitted in an crewman’s possession.
 * Any armor, clothing, or emblem that shows one as a hostile actor to Solgov, or the ship itself.
+* Any combat-rated voidsuit or hardsuit equal to or superior in protection to the voidsuits assigned to CAS personnel.
 
 ## How to Handle Ship Conflicts
 Let's face it, life aboard a vessel at void is hard and stressful. If you’ve found yourself in a verbal or otherwise conflict with another crewman or contractor, the following guidelines should be followed to prevent any undue escalation and hopefully seek a resolution.
