@@ -5,7 +5,7 @@
 **Common Language:** Sinta'Unathi<br>
 **Government Type:** Polytheistic Theocracy<br>
 
-Unathi are a tall reptilian race from Moghes, and the center of both the Moghes Dominion and its guiding religion, the Unity. The Unathi have carved a place for themselves through faith and diplomacy, though escalating conflicts with the extremist Redeemer sect of the Unity have given pause to the Dominion's once-meteoric rise.
+Unathi are a tall reptilian race from the high heat world of Moghes, and the center of both the Moghes Dominion and its guiding religion, the Unity. The Unathi have carved a place for themselves through faith and diplomacy, though escalating conflicts with the extremist Redeemer sect of the Unity have given pause to the Dominion's once-meteoric rise.
 
 ## Biology
 Unathi typically average in height at 6'11''(204cm) in males and 6'7'' (199cm) in females. They are bipedal and possess many features archetypical to reptiles, including cold-bloodness. Their heavy-set builds (250 kg to 350) and thick skeletons and protective scutes lend them some extra resilience, but limit their mobility.
