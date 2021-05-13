@@ -27,7 +27,7 @@ While most of these explain themselves. What defines a personal defense weapon w
 * Any inventions which are created aboard Northern Light belong only to Nanotrasen. Nanotrasen staff may sell them to the ship's inhabitants if deemed necessary.
 * All equipment within the bounds of the medical and science departments (outside of personal property) are considered property of Nanotrasen.
 * Nanotrasen may freely sell steroids, prostheses, bionics, nonessential surgical treatments, and any medical supplies outside of necessary medical care at their discretion.
-* All unknown technology, anomolies, and artifacts acquired by Nanotrasen on away missions are property of Nanotrasen. 
+* All materials and objects obtained on any NT-sponsored expedition are to be distributed by the Chief Science Officer.
 * Shuttle Vasily Dokuchaev is owned by Nanotrasen.
 
 ### The Rights of Einstein Engineering Solutions
@@ -38,10 +38,12 @@ While most of these explain themselves. What defines a personal defense weapon w
 * Einstein engines may charge for purely cosmetic or nonessential work at their discretion.
 
 ### The Rights of the Free Trade Union
-* All materials and objects obtained on any asteroid, derelict, or within the cargo bay are the sole property of the Guild Merchant. With exception to unknown technology, artifacts, and anomolies found by Nanotrasen.
+* All materials and objects within the cargo bay are the sole property of the Guild Merchant.
+* All materials and objects obtained on any FTU-sponsored expedition are to be distributed by the Guild Merchant.
 * All Union Techs in the facility are employed directly by the Union board.
 * All exports and imports of material goods to the facility are to go through the Union.
 * The Mining Barge, the Hulk, is owned by the Union
+* The Union has exclusive mineral rights on all sanctioned NEV Northern Light expeditions.
 
 ### The Rights of The Club
 * All funds and goods within the service account are direct property of the Club Manager.
