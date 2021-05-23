@@ -1,5 +1,5 @@
 ### Rule 0: 
-Follow the golden rule. If you don’t know what this means, don’t be afraid to ask.
+Above all else, treat each other with the respect your fellow player deserves
 
 ### Rule 0a: 
 Don't be shitty in ahelps. This never helps your case.
