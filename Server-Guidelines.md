@@ -8,6 +8,18 @@ While not hard rules, these are more guiding principles and playstyles for the i
 ### The focus is not antagonists: 
  Eris' code is unique in the sense that it doesn't REQUIRE a designated bad guy to make the game fun. There's plenty of ways to entertain yourself and roleplay and the ship always has another problem to fix. Antagonists should be special, not an every day thing.
 ***
+## Setting Themes
+
+### Not the usual SS13:
+ Much like Eris, Occulus tries to break the usual mold of SS13 settings. NT, syndicates, bluespace everything, etc, etc. While these things exist. They've been massively de-scaled in scope to be made sane rather than remain a corporate dystopia parody. Don't go into it expecting NT to run everything and clowns as actual staff.
+
+### Bronze age of sail:
+ With the advent of bluespace opening up inter-system travel there's a renaissance of exploration and colonization promising endless opportunities and riches in the Milky Way. In truth however it's hardly that exciting for the common person. Rarely planets are habitable and even more rarely do they have intelligent life. The logistics of nullspace exploration are all very boring and rarely the danger is worth what can be found. For those that life suits though, there's no place they rather be than out at void.
+
+### The more the universe changes, the more humanity stays the same:
+ For as long as humanity has existed, and by extension other sapient species the same ugly vices have ruled them and their survival; greed, cruelty, violence. Even in the first generation of immortals with access to technological miracles far beyond our own today does humanity face the same old problems. Thankfully no one has to all share the same overcrowded planet anymore. However the average day still feels the same. Stupid slapfights on social media, corporate subscriptions to nearly any service or good, and government incompetency funded by taxpayers. At least you can get a cool new hovercar... Right? 
+
+
 ## General roleplaying tips
 
 ### Think of the server like a television series or character drama:
