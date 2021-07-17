@@ -4,18 +4,20 @@ The Northern Light's regulations exist as a guideline for what is and isn't allo
 ***
 
 ### Minor Violations:
-* **Minor trespassing into areas not granted by ID access** - 1,000cr paid to the trespassed department in question.
-* **Theft of property belonging to another employee or company** - 1,000cr paid to offended department/item returned.
-* **Possession of a Contraband Item** - confiscation with re-compensation within reason.
-* **Possession of lethal munitions without registration/reason** - confiscation with re-compensation within reason.
-* **Vandalism** - 1,000cr fine
-* **Animal cruelty** 1,000cr fine
+* **Minor trespassing into areas not granted by ID access** - 900cr paid to Aegis general funds.
+* **Theft of property belonging to another employee or company** - Double the value of the item in question with half paid to the injured party. Minimum of 300cr.
+* **Possession of a Contraband Item** - Confiscation with re-compensation for voluntary trade-ins.
+* **Possession of lethal munitions without registration/reason** - Confiscation with re-compensation for voluntary trade-ins.
+* **Vandalism** - 900cr for each instance. 450cr if the perpetrator repairs and cleans up the area.
+* **Animal cruelty** 1,200cr fine
+* **Disrupting Ship Operations** - 900cr and detainment until perpetrator has calmed down. Maximum of 20 minutes in holding cell. Must be approved by the acting captain.
 ***
 ### Moderate Violations:
 * **Major tresspass into areas of high security** - Detainment followed by questioning pending command orders.
 * **Minor neglect of Duty** - 1,500cr fine, command notified.
-* **Assault with capability** - Detainment followed by questioning + 2000cr fine.
+* **Assault with capability** - Detainment followed by questioning + 2100cr fine.
 * **Battery** - Detainment followed by questioning, command notified for further resolution if needed.
+* **Illegal Removal of Communications - 2,100cr, immediate suspension if performed by Aegis personal. Only the acting captain may authorize removal of communications equipment.
 ***
 ### Major Violations
 * **Aggravated battery** - Detainment pending command orders.
