@@ -17,7 +17,6 @@ The Northern Light's regulations exist as a guideline for what is and isn't allo
 * **Minor neglect of Duty** - 1,500cr fine, command notified.
 * **Assault with capability** - Detainment followed by questioning + 2100cr fine.
 * **Battery** - Detainment followed by questioning, command notified for further resolution if needed.
-* **Illegal Removal of Communications** - 2,100cr, immediate suspension if performed by Aegis personal. Only the acting captain may authorize removal of communications equipment.
 ***
 ### Major Violations
 * **Aggravated battery** - Detainment pending command orders.
