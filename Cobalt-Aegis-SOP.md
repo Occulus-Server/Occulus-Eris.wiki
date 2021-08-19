@@ -25,11 +25,11 @@ When in doubt, remember the lethal intent triangle:
 * **Intent: Does a hostile have lethal intent in their actions?**
 * **Capability: Can a hostile person even physically commit a lethal action?**
 
-For high-ranking Aegis staff, remember that Aegis does offer weapon and ammunition turn-ins for lethal and high-velocity rounds. In facilities that allow weapons you should always be willing to exchange ballistics and armor-piercing ammo for Less-than-lethal equivalents.
-
 If all these conditions are met, remember your duties to your first priorities in safety - yourself, your customers, and then everyone else
 
 With these three core tenets established, let’s go over how to handle what you might encounter on a job site.
+
+For high-ranking Aegis staff, remember that Aegis does offer weapon and ammunition turn-ins for lethal and high-velocity rounds. In facilities that allow weapons you should always be willing to exchange ballistics and armor-piercing ammo for Less-than-lethal equivalents.
 
 
 ## Common Threats
