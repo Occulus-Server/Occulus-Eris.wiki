@@ -35,7 +35,62 @@ I mean, no, it's not. But going in as an antagonist you should have a mindset th
 
 ## Specific Antagonist Guidelines
 
-###
+Due to the nature of the game, we have a few additional recommendations involving each type of antagonist.
+
+### Traitor
+
+Traitor is the simplest, and most flexible antagonist type. As the baseline there are very few special recommendations around it. That said, the traitor uplink on a PDA is not considered an IC thing. If you see it as a crewmember, simply close the program and ignore it.
+
+### Carrion
+
+Carrions are not your character! They are a basketball-sized spider in the chest cavity of a person, puppeting the body's movements. While they may steal some traits from their host, ultimately they are not crwemembers nor do they have any reason whatsoever to care about the well-being of the crew.
+
+Carrions are always hostile. They have killed a member of the crew to infiltrate the ship, and many of their abilities require they kill or maim other members of the crew.
+
+NT Sci and NT Med are aware of a blood test that exists to identify disguised carrions. NT in general may identify many of the body parts of a carrion at a glance.
+
+NT and Aegis have standing orders to contain and study any hostile Xenofauna. This includes Carrions.
+
+Carrion spiders in the wild are known, visible, hostile wildlife and are free for anyone to destroy on sight. Mindboiler spiders in particular are considered a form of assault.
+
+The Carrion, if detached, is a clear monster and is fair game to destroy.  The "Human" body of a carrion is considered safe to revive once the spider core is gone.
+
+
+### Occultist
+
+Occultists ***are members of the crew*** who have went insane and acquired strange powers. They are afforded all the protections of being members of the crew. When playing as an Occultist, keep in mind that your character is still themselves... just twisted.
+
+Occultists ***should not be subtle***. Your character is seeing things, hearing things, and should be ***actively trying to drive themselves and others over the breaking point for breakdowns.*** Many of your abilities are noisy, messy affairs on purpose. You should not hesitate to use them!
+
+Note that ***abilities that directly reduce sanity*** are considered a form of assault/battery. If you start screaming to drive people mad, they are permitted to shoot you.
+
+Anyone in NT is aware that removing the tumor in an Occultist *will* kill them.
+
+Aegis is expected to play a *light* hand, unless an Occultist starts actively breaking regulations and hurting people. Remember: These ***are*** your friends and comrades
+
+### Mercenary
+
+Mercenaries are outside, generally hostile forces that have a vested interest in someone, or something, on the ship.
+
+Mercenaries are by default considered armed intruders unless they explicitly request permission to dock. If a Merc shows up without warning it is fair game to fire on them/attempt to detain them. Remember: Multiple outside groups want to take over the CEV Northern Light for their own purposes, and the crew is obligated by their contract to prevent this.
+
+The mercenary warning announcement alone is sufficient cause for command to raise the alert to Blue at command's discretion, even if faked.
+
+Assaults on the mercenary ship are strictly prohibited by the crew. Doing so without explicitly asking admins beforehand is grounds for a ban.
+
+Using the Move-Down command to exploit on the mercenary ship is grounds for a week ban from the server. Do not do it.
+
+Mercenaries are expected to try and assault or infiltrate the ship. Do not camp on your own ship.
+
+### Rogue Drone
+
+### Inquisitor
+
+### Bounty Hunter
+
+### Malfunctioning AI
+
+### Cortical Borer
 
 ## Playing Around Antagonists as Crew
 
