@@ -93,3 +93,7 @@ Attacks on sanity fall under this category.
 The fourth level of escalation. Combat with lethal weaponry, mass sabotage, and active combat with multiple members of the crew. If this level of escalation is reached, it is safe to assume one or more parties will be seriously injured or killed in the crossfire.
 
 Escaping from confinement is always considered this level of escalation. Aegis is permitted to respond to escapees with live bullets.
+
+### Kill on Sight
+
+The final level of escalation. Reserved for antagonists who have shown extreme hostility. Generally only command can do this, and they *must* have a justified reason for doing so. At this level, the entire crew is expected to take up arms against the hostile.
