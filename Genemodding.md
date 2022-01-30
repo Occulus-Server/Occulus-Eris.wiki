@@ -18,4 +18,4 @@ The past two centuries has made most cosmetic and performance splices affordable
 
 Examples skin color or texture changes, hair color changes or minor cosmetic work. However on the other end of the spectrum are heavy modifications or custom body resleeves such as tauric lower halves or species transplants. 
 
-Mekhane's concerning rise in popularity and their tenets of body freedom have also thrown a wrench in body modification pricing. However legally their work is not approved or condoned by any medical board, as is their cruciforms. 
+Mekhane's concerning rise in popularity and their tenets of body freedom have also thrown a wrench in body modification pricing. However legally their work is not approved or condoned by any medical board, nor are their cruciforms. 
