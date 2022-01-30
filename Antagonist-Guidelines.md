@@ -28,6 +28,10 @@ Contrary to popular belief, the people who try and maintain order on the server 
 
 We are also there if you are ever worried you might be going too far. It doesn't hurt to ask if you think something is going to be questionable.
 
+### Losing is Fun
+
+I mean, no, it's not. But going in as an antagonist you should have a mindset that you aren't here to "win". The goal here is to have a good story, have fun while doing it, and hopefully laugh at how stupid we all looked after the fact. Experiment! Do different/interesting things! Cry in despair as your carefully laid plans and lair get eaten by a blob! The whole point is to have fun in the end!
+
 
 ## Specific Antagonist Guidelines
 
