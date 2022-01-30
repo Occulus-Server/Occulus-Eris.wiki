@@ -21,3 +21,4 @@ For everything you need to know about your relevant job choice.
 ## Other
 [[General Crew SOP]]<br>
 [[Northern Light Regulations]]
+[[Antagonist Guidelines]]
