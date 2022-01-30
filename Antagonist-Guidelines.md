@@ -1,9 +1,32 @@
 # So you want to play the bad guy...
-***
+
+Awesome! No really. Antagonist is one of the hardest, most problematic, and absolutely most rewarding roles to play in this game. By taking up the mantle, you are taking responsibility for the round as well as doing your best to entertain up to thirty other people in a wild, unpredictable, chaotic mess of a game.
+
+It's a difficult, but rewarding role. Good antagonists are lauded as people who make the whole game worth playing, while bad ones generate salt and make people want to leave.
 
 ## General Antagonist Guidelines
-###
+### You are a main character
 
+This should be obvious, but it's worth stating. When you roll antagonist the story and the round actually **do** revolve around you. **You** are the mover and shaker of the story. If done well, all eyes should eventually be trained on you and the story you weave. So let your stones drop, open your heart, and tell the best story you can! This is literally your time to shine!
+
+### It's okay to be bad.
+
+If you don't think your storytelling skills are good enough for you. I have two things to tell you.
+
+1. They are! If your abilities weren't good enough, we wouldn't want you here. The mere fact that you were invited by friends and friends of friends means **we know you are able to do this.**
+2. Our stories suck too! Just because a story is **bad** doesn't mean it's not worth telling! There is nothing to be ashamed of, and even a bad story can be fun!
+
+### It's okay to be Bad.
+
+As an antagonist, there is an expectation to do crazy, wild, dangerous, and occasionally brutally violent things. You may need to hurt, betray, fire upon, or even explode close friends... and this is okay!
+
+As an antagonist, nothing you do in that capacity is considered to be a canon action. Antagonist action is always waived away as "Someone else" if it is mentioned at all! Rolling antag gives you a clean slate after the fact. Please don't hesitate to use it!
+
+### Admins are your friends
+
+Contrary to popular belief, the people who try and maintain order on the server often are very much on your side. If you want to do something unusual, just ring us up with F1 (ahelp) to ask for something! We may ask for things in exchange (Telecrystals, live sacrifices, massive meals, and cookies are common requests) but it's rare that we will give  a flat no as a response! We want to help you succeed at making your story great!
+
+We are also there if you are ever worried you might be going too far. It doesn't hurt to ask if you think something is going to be questionable.
 
 
 ## Specific Antagonist Guidelines
@@ -27,6 +50,12 @@ When faced with a guy firing guns randomly, causing massive damage, or destroyin
 ### The Antagonist Leads, you follow
 
 When dealing with antagonists, your level of force should match up and never exceed the level of force of the antagonist. If the antagonist player is RPing heavily... you RP back. If the antagonist player is causing only light damage/mischief, you should likewise treat them with a light hand. Only in the face of a highly aggressive, hostile antagonist should you be pulling out the big guns.
+
+### Flipping Sides
+
+If you believe your character has sufficient motive or reason to help an antagonist they may do so within reason. If there is ever doubt or hesitation about if an action is too far, simply ahelp before acting.
+
+On the other side, it is very poor form to turn around and reveal an antagonist who trusted you with information about their antag status. Remember, Antaqs have very few people who they can trust, and betraying that trust only makes their job... the hardest one on the ship.... that much harder.
 
 ### De-Escalation and Capture
 
