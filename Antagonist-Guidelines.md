@@ -49,7 +49,7 @@ When faced with a guy firing guns randomly, causing massive damage, or destroyin
 
 ### The Antagonist Leads, you follow
 
-When dealing with antagonists, your level of force should match up and never exceed the level of force of the antagonist. If the antagonist player is RPing heavily... you RP back. If the antagonist player is causing only light damage/mischief, you should likewise treat them with a light hand. Only in the face of a highly aggressive, hostile antagonist should you be pulling out the big guns.
+When dealing with antagonists, your level of force should match up and avoid exceeding the level of force of the antagonist. If the antagonist player is RPing heavily... you RP back. If the antagonist player is causing only light damage/mischief, you should likewise treat them with a light hand. Only in the face of a highly aggressive, hostile antagonist should you be pulling out the big guns.
 
 ### Flipping Sides
 
@@ -66,3 +66,30 @@ Should an antagonist be detained, captured, killed, or stopped then the crew is 
 ### Escaping Confinement
 
 Breaking handcuffs or breaking confinement is considered a full escalation. Antagonists who prove they cannot be contained and have a history of hostility are fair game in every sense of the word.
+
+## Escalation
+
+Escalation is an important concept for antagonists and non-antagonists alike. Generally there are a few tiers of escalation. As always, Antagonists should be setting the pace for escalation. If a member of the crew is escalating a situation, they need to have a sound reason for doing so.
+
+### Passive Roleplay
+
+The lowest level of escalation. There is no threat of violence. Buying things from the union, visiting medbay for a checkup, or talking to someone about a manifesto is passive roleplay.
+
+### Threats, hostility, light mischief
+
+The second level of escalation. Petty theft, horsing around, threatening, and brandishing weapons all fall under this level. Nonviolent attempts to detain fall in this level.
+
+A known, uncontained Xenobiological threat (such as a revealed Carrion or Occultist) is always at minimum in this tier.
+
+### Skirmishing/Light Violence/Sabotage
+
+The third level of escalation. Combat with rubber bullets, brawling, sabotage, and evading arrest fall under this level of escalation. Nonlethal take-down attempts fall in this level. Calling for backup on the radio also falls under this level.
+
+A hostile actor (such as a mercenary) is always considered at this level if not explicitly permitted by command.
+Attacks on sanity fall under this category.
+
+### Lethal Force
+
+The fourth level of escalation. Combat with lethal weaponry, mass sabotage, and active combat with multiple members of the crew. If this level of escalation is reached, it is safe to assume one or more parties will be seriously injured or killed in the crossfire.
+
+Escaping from confinement is always considered this level of escalation. Aegis is permitted to respond to escapees with live bullets.
