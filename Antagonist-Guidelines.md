@@ -96,4 +96,4 @@ Escaping from confinement is always considered this level of escalation. Aegis i
 
 ### Kill on Sight
 
-The final level of escalation. Reserved for antagonists who have shown extreme hostility. Generally only command can do this, and they *must* have a justified reason for doing so. At this level, the entire crew is expected to take up arms against the hostile.
+The final level of escalation. Reserved for antagonists who have shown extreme hostility. Generally only command can do this, and they *must* have a justified reason for doing so. At this level, the entire crew is expected to take up arms against the hostile. Generally anything short of "They Delaminated the Engine" or "They killed half of a department" or "They tried putting phoron in distro' isn't enough.
