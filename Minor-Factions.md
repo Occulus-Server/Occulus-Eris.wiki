@@ -14,17 +14,15 @@ Many political blocs and lobbying groups make up Solgov's representive governmen
 
 ### Prime Directive:
 Prime Directive is either seen as a humanity supremacist or ecological collective, depending who's asked. Based off a centuries old media trope as their name and motto, Prime Directive makes it their mission to lobby for reforms in Solgov's diplomatic branch using past first-contact mistakes or oversights as ammunition to return protectorate species back to 'how they were' and support an isolated humanity and Solgov. 
-
-***
-## Minor Faiths
-### The Children of Mekhane: 
-A transhumanist cult dedicated to immortality and welfare to all dressed in a latin and abrahamic motif, the Children of Mekhane were unheard of until a few years ago. Coming to impoverished and rural colonies and habitats offering food, shelter, medical aid, technical help, and immortality - all for free. While most viewed this with suspicion the cult grew very quickly into the popular movement it is now. However their 'miracle technology' is almost totally unexplained, even by their own members. This has lead the cult's medical devices and treatment being unapproved of by most major governments and medical boards as it's not gone past them, despite how much 'it just works'. 
-
-While many members are outright ignorant to just the cult's origins and resources. Those who were part of it's founding or trusted enough know of the wealthy circle of elites funding it, and it's bleeding edge R&D team. This and many other secrets of the cult they dare not reveal, if the stories of 'excommunicated' members are anything to go by.
-
 ***
 
 ## Research Groups
+
+### The Children of Mekhane: 
+A transhumanist cult dedicated to immortality and welfare to all dressed in a latin and abrahamic motif, the Children of Mekhane were unheard of until a few years ago. Coming to impoverished and rural colonies and habitats offering food, shelter, medical aid, technical help, and immortality - all for free. While most viewed this with suspicion the cult grew very quickly into the popular movement it is now. However their 'miracle technology' is almost totally unexplained, even by their own members. This has lead the cult's medical devices and treatment being unapproved of by most major governments and medical boards as it's not gone past standard testing trials, while membership to The Cult of Mekhane is not illegal except in Dominion space. Most of their technology is banned for installation and use and the cult itself faces persecution most everywhere they set up sects. Popular support by the public however has kept the jackboot of Solgov and other bodies in check so far. 
+
+While many members are outright ignorant to just the cult's origins and resources. Those who were part of it's founding or trusted enough know of the wealthy circle of elites funding it, and it's bleeding edge R&D team. This and many other secrets of the cult they dare not reveal, if the stories of 'excommunicated' members are anything to go by.
+
 ### The Lazarus Foundation:
 The Lazarus foundation is an independent, non-profit research trust that both donates, lobbies and conducts their own work into controversial research topics that they feel is a benefit to sapient life regardless of social barriers. Many accredited scientists openly show support or directly help for the foundation. 
 
