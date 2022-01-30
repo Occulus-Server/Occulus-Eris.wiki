@@ -1,0 +1,12 @@
+## What are Cybernetics?
+Cybernetics, by the accepted legal definition are foreign, mechanical augments or attachments to the living body that replace, mimic, or enhanced biological limits and functions. While they were the first steps into transhumanism, now outpaced by biomodifcation, they still see use by the majority of the human, skrell and Teshari population. Being both the cheaper, less time-consuming and cost-efficient bodymodding option.
+
+## What Kinds of Cybernetics Exist?
+An easier question would be what kinds of cybernetics don't exist. Where there's an organ, limb, or need to push a limit, companies like Veymed, Nanotrasen, or GenTech fill the market. The most obviuos examples for the past few centuries have been artificial limbs that give sensory feedback, replacement organs, artificial hormone glands, synthetic muscle fibers, and even concealed weapons or tools. 
+
+However in the current decade cybernetics research has far outpaced it's limited scope. Sporting expensive options such as cognitive assistants, full-on cyberbrains, fully synthetic bodies, nanohive implants that serve countless functions and greater weaponization of the sapient body. While most of these options are physically obviuos and liable to make others cross the street to avoid someone so augged up. The potency of these implants cannot be doubted.
+
+## How Legal Are Cybernetics?
+Like most topics within Solgov, It Depends®. Many systems have varying laws on the legalities of cybernetics ranging from limiting their function, sale, taxation and registration. This legal mire by extension applying to other extensive body modification. The [SIL](https://github.com/Occulus-Server/Occulus-Eris/wiki/The-Skrellian-Diplomatic-Fleet) and [TTA](https://github.com/Occulus-Server/Occulus-Eris/wiki/The-Tajaran-Teshari-Alliance) oddly are the most lax monolithic bodies on the topic of cybernetics. Owing both to Skrellian ideologies of 'subtle' improvements to the body and the Teshari's desire to stay competitive in military and labor markets. However by contrast the Dominion only allows cybernetics within it's citizens under the most dire circumstances to preserve life - even then at a heavy cost in social standing.
+
+## WIP
