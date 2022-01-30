@@ -20,5 +20,5 @@ For everything you need to know about your relevant job choice.
 [[The Menu]]
 ## Other
 [[General Crew SOP]]<br>
-[[Northern Light Regulations]]
+[[Northern Light Regulations]]<br>
 [[Antagonist Guidelines]]
