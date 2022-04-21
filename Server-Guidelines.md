@@ -45,6 +45,21 @@ This doesn't mean violent conflict but rather inter-character conflict. Not ever
 ### Your spessmen matters, put some effort into them.
 Stop to give thought into just who your character is, their name, why and their first impressions. This means not giving them a meme name, filling out flavor text and forming some kind of idea on why they are where they are. Again, this is a server of characters and it only works so long you put effort into it.
 
+### Escalation and Deescalation
+
+Antagonists happen, and there's going to be conflict. How you deal with the rise and fall of conflict matters, so keep this in mind when interacting with the changling levels of escalation set out [in the Escalation guidelines.](https://github.com/Occulus-Server/Occulus-Eris/wiki/Antagonist-Guidelines#escalation) These guidelines (and the following on Deescalation) don't just apply to antagonists, but to all crew. They just so happen to come up the most in interactions with antagonists so they are located there as well. 
+
+The Antagonist Leads, you follow:
+When dealing with antagonists, your level of force should match up and avoid exceeding the level of force of the antagonist. If the antagonist player is RPing heavily... you RP back. If the antagonist player is causing only light damage/mischief, you should likewise treat them with a light hand. Only in the face of a highly aggressive, hostile antagonist should you be pulling out the big guns.
+
+De-Escalation and Capture:
+As a crewmember, if an antagonist is trying to de-escalate it is good form to try and follow suit by matching the de-escalation with de-escalation of your own. However, you are not required to do so. 
+
+Should an antagonist antagonist surrender (by going prone on the floor), or be detained, captured, killed, or similar then the crew is expected to likewise stand down. Do not stay in on a hostile, aggressive footing if you have someone restrained or disabled (unless, of course, they attempt escape. At that point they are fair game.) If a situation has been declared publicly defused by a commanding officer or similar, it is considered to be de-escalated completely. This is usually shown by a drop to green alert, public statements that the situation is under control, or similar. If your boss is telling you it's de-escalated, it's de-escalated.
+
+Escaping Confinement:
+Breaking handcuffs or breaking confinement is considered a full escalation. Antagonists who prove they cannot be contained and have a history of hostility are fair game in every sense of the word.
+
 ***
 ## As an Antagonist
 
