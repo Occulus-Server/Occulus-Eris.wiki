@@ -31,7 +31,7 @@ Revival: No additional charge past other costs
 
 
 _1_ Medical staff may, at their discretion, charge above the minimum rate for treatment. Trade in materials is accepted at export value of the materials provided. Please reference an export scanner for additional information.<br>
-_2_ Non-crew are never insured. Uninsured individuals must have such noted in their medical records. Always check medical records before medical release.<br>
+_2_ Non-crew are never in-network for insurance. Uninsured crew-members must have such noted in their medical records. Always check medical records before medical release.<br>
 _3_ In-Depth Prosthetic Repair involves any operation wherein a prosthetic limb requires the exterior panel be opened<br>
 _4_ Covers the Head, Torso, and Lower Torso. <br>
 <br>
