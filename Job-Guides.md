@@ -11,7 +11,7 @@ For everything you need to know about your relevant job choice.
 ## Free trade Union
 [[Free Trade Union SOP]]
 ## Nanotrasen Medical Division
-[[Medical SOP]]
+[[Medical SOP]]<br>
 [[Baseline Medical Costs]]
 ## Nanotrasen Science Division
 [[Research and Development SOP]]
