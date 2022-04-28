@@ -1,4 +1,5 @@
-# Mandatory Medical Care Minimums* for non-insured inhabitants**
+# Mandatory Medical Care Minimums* 
+###for non-insured inhabitants**
 ## Basic Services
 Non-Invasive Wellness check - Free
 Full Body Scan - Free
