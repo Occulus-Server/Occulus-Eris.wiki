@@ -1,26 +1,26 @@
 # Mandatory Medical Care Minimums(1) for non-insured inhabitants(2) of the Northern Light
 
 ## Basic Services
-Non-Invasive Wellness check - Free
-Full Body Scan - Free
-Purchase of Medical Supplies - Scan at Register
-Spacaecillin Administration - Free
-
-Sleeper Use - 100cr
-Basic First Aid (Bandages, Ointment, Tricordrazine/Kelotane Treatment) - 200cr
+Non-Invasive Wellness check - Free<br>
+Full Body Scan - Free<br>
+Purchase of Medical Supplies - Scan at Register<br>
+Spacaecillin Administration - Free<br>
+<br>
+Sleeper Use - 100cr<br>
+Basic First Aid (Bandages, Ointment, Tricordrazine/Kelotane Treatment) - 200cr<br>
 Advanced First Aid (ATK, ABK, Splinting, Bicaridine/Dermaline Treatment) - 300cr
 
 ## Advanced Services
 
-Non-Invasive Prosthetic Repair - 100cr
-In-Depth Prosthetic Repair - 200cr per limb (3)
-Major Surgery (Limbs) - 300cr per limb
+Non-Invasive Prosthetic Repair - 100cr<br>
+In-Depth Prosthetic Repair - 200cr per limb (3)<br>
+Major Surgery (Limbs) - 300cr per limb<br>
 Major Surgery (Torso) - 900cr (4)
 
 ## Augmentation and Alteration
 
-Augmentation Installation - 100cr
-Implant or Augment Removal - 300cr
+Augmentation Installation - 100cr<br>
+Implant or Augment Removal - 300cr<br>
 
 ## Revival
 
