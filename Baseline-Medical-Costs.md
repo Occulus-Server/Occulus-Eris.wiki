@@ -1,5 +1,5 @@
-## Mandatory Medical Care Minimums* for non-insured inhabitants**
-# Basic Services
+# Mandatory Medical Care Minimums* for non-insured inhabitants**
+## Basic Services
 Non-Invasive Wellness check - Free
 Full Body Scan - Free
 Purchase of Medical Supplies - Scan at Register
@@ -9,19 +9,19 @@ Sleeper Use - 100cr
 Basic First Aid (Bandages, Ointment, Tricordrazine/Kelotane Treatment) - 200cr
 Advanced First Aid (ATK, ABK, Splinting, Bicaridine/Dermaline Treatment) - 300cr
 
-# Advanced Services
+## Advanced Services
 
 Non-Invasive Prosthetic Repair - 100cr
 In-Depth Prosthetic Repair - 200cr per limb
 Major Surgery (Limbs) - 300cr per limb
 Major Surgery (Torso) - 900cr
 
-# Augmentation and Alteration
+## Augmentation and Alteration
 
 Augmentation Installation - 100cr
 Implant or Augment Removal - 300cr
 
-# Revival
+## Revival
 
 Revival: No additional charge past other costs
 
