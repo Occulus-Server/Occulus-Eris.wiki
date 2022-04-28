@@ -35,4 +35,4 @@ _2_ Non-crew are never insured. Uninsured individuals must have such noted in th
 _3_ In-Depth Prosthetic Repair involves any operation wherein a prosthetic limb requires the exterior panel be opened<br>
 _4_ Covers the Head, Torso, and Lower Torso. <br>
 <br>
-Medical Staff are reminded that medical is required to provide baseline lifesaving operations regardless of affiliation or insurance status. Payment for non-insured inhabitants is to be handled after care is complete.<br> In the event an individual is unable or unwilling to pay, Aegis or Command is to be involved with the situation. 
+Medical Staff are reminded that medical is required to provide baseline lifesaving operations regardless of affiliation or insurance status. Payment for non-insured inhabitants is to be handled after care is complete.<br><br> In the event an individual is unable or unwilling to pay, Aegis or Command is to be involved with the situation. 
