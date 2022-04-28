@@ -12,6 +12,7 @@ For everything you need to know about your relevant job choice.
 [[Free Trade Union SOP]]
 ## Nanotrasen Medical Division
 [[Medical SOP]]
+[[Baseline Medical Costs]]
 ## Nanotrasen Science Division
 [[Research and Development SOP]]
 ## The Church of the Mekhane
