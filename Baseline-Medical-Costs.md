@@ -1,5 +1,4 @@
-# Mandatory Medical Care Minimums* 
-### for non-insured inhabitants** of the Northern Light
+# Mandatory Medical Care Minimums* for non-insured inhabitants** of the Northern Light
 
 ## Basic Services
 Non-Invasive Wellness check - Free
