@@ -1,4 +1,4 @@
-# Mandatory Medical Care Minimums* for non-insured inhabitants** of the Northern Light
+# Mandatory Medical Care Minimums_1_ for non-insured inhabitants_2_ of the Northern Light
 
 ## Basic Services
 Non-Invasive Wellness check - Free
@@ -30,5 +30,5 @@ Revival: No additional charge past other costs
 ***
 
 
-_1_ Medical staff may, at their discretion, charge above the minimum rate for treatment. Trade in materials is accepted at export value of the materials provided. Please reference an export scanner for additional information.
+_1_ Medical staff may, at their discretion, charge above the minimum rate for treatment. Trade in materials is accepted at export value of the materials provided. Please reference an export scanner for additional information.<br>
 _2_ Non-crew are never insured. Uninsured individuals must have such noted in their medical records. Always check medical records before medical release.
