@@ -30,5 +30,5 @@ Revival: No additional charge past other costs
 ***
 
 
-* Medical staff may, at their discretion, charge above the minimum rate for treatment. Trade in materials is accepted at export value of the materials provided. Please reference an export scanner for additional information.
-** Non-crew are never insured. Uninsured individuals must have such noted in their medical records. Always check medical records before medical release.
+_1_ Medical staff may, at their discretion, charge above the minimum rate for treatment. Trade in materials is accepted at export value of the materials provided. Please reference an export scanner for additional information.
+_2_ Non-crew are never insured. Uninsured individuals must have such noted in their medical records. Always check medical records before medical release.
