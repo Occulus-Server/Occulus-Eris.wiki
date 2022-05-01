@@ -8,3 +8,7 @@ A pair of sapient, pre-industrial species from Tal, forced into first contact af
 
 ## [[Zorren]]
 A functionally extinct species of canine-like sapients. Unfortunate enough to have such compatible genetic sequences with Terran genemodding.
+
+## [[Prometheans]] 
+An artificially created species aboard the Northern Light by Nanotrasen R&D, time will only tell just what science has wrought.
+
