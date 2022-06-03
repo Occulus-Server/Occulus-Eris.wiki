@@ -34,3 +34,6 @@ Kalaism says that the way to happiness is to live an eventful but fulfilling lif
 
 ## Current Day
 At the present, the Shoussin Union is a loosely united stellar alliance between their home systems' planets, mostly co-existing out of necessity should the Dominion, UTS, Skrell or others make a move, political or otherwise. Each planet mostly functions autonomously, with its own governments and sub-governments. While most shucans tend to stay within their own territory, it is not uncommon for either agnostic or Kalaism-following shucan to leave in pilgrimage to other territories, usually taking passage through the merchant fleets that travel to UTS space.
+
+***
+*Credit for Deck goes to Rock, who wrote all of this.*
