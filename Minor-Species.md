@@ -12,3 +12,6 @@ A functionally extinct species of canine-like sapients. Unfortunate enough to ha
 ## [[Prometheans]] 
 An artificially created species aboard the Northern Light by Nanotrasen R&D, time will only tell just what science has wrought.
 
+## Shucan
+An amphibious species from a small system uncommonly seen in the greater galaxy. 
+
