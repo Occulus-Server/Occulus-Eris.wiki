@@ -34,4 +34,4 @@ Of course, Skrell are people beyond this, and they show more of themselves to pe
 Today the Skrell by population and territory make up the dominant power in the known galaxy, making up a large potion of the Perseus arm. However not all of it is inhabited. While not having a history of outright violence with any other species, Skrell's advanced technology and relative head start in the FTL race has put their neighbors at a diplomatic unease.
 
 ***
-*Credit for Skrell goes to Rock, who put so much effort into the Skrell. *
+*Credit for Skrell goes to Rock, who put so much effort into the Skrell.*
