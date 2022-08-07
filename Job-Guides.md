@@ -4,7 +4,7 @@ For everything you need to know about your relevant job choice.
 [[Command SOP]]<br>
 [[CAPRICE AI Protocol]] 
 ## Cobalt Aegis Security
-[[Aegis 101 - By Jamini]]<br>
+[[Aegis 101]]<br>
 [[Cobalt Aegis SOP]]
 ## Einstein Engineering
 [[Engineering SOP]]
