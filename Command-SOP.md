@@ -51,7 +51,7 @@ This cult is not a deckhand story, we have many classified reports of just how r
 It's a common occurrence holes to decks that don't, or shouldn't exist sometimes pop up. These kind of anomalies are the perfect chance to study the ship. While some crew will quietly loot it for profit, this act should be discouraged. Make it known that if these pits are found to let the closest command or research personnel know so a proper expedition(with looting rights!) can be set up. The crew will be much more keen to report these anomalies if they're promised a spot to come along and a small profit out of it.
 
 ## The BSD
-We do not know where it is, part of our mission is to find it. Some of our research experts suspect the drive might be responsible for this ship's state, but until we find it, we'll never know. If anyone questions too hard on the drive's location politely, but firmly inform them that it's classified for safety reasons.
+~~We do not know where it is, part of our mission is to find it. Some of our research experts suspect the drive might be responsible for this ship's state, but until we find it, we'll never know. If anyone questions too hard on the drive's location politely, but firmly inform them that it's classified for safety reasons.~~ **Update** As of 9/7/2422 the Drive has been sighted by both command and general crew of all departments, this story is no longer valid. Updates will be forthcoming as we learn more.
 
 ### In Closing
 You among many others are now owners to the greatest scientific anomaly of the century. Share with your department or crew only what they need to know and we'll make it back to civilized space as heroes.
