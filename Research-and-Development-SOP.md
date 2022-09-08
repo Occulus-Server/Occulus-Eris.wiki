@@ -42,6 +42,8 @@ Thirdly, the 'Deep Maints' as they're known. They defy all explanation and hold 
 
 Finally, and most importantly - The Bluespace Drive. We've never found it in the aft of the ship despite there being a functioning gravity generator and place for a reactor engine. While the drive can be activated manually or set to an interval timer... It's lack of location is a major theory it might be responsible for the ship's nature. For now command and Einstein Engines are to tell anyone curious the drive's location is classified to prevent sabotage.
 
-Good luck, and remember - this is not to be public knowledge.
 
+``Good luck, and remember - this is not to be public knowledge.~~
 
+### Update as of 9/7/2422
+We found it, or rather most of the general crew found it within the stable parts of the vessel, while it had only shown itself for a few hours and those present have been claiming the Drive, or ship itself is sentient and sapient. This changes almost all of our present hypothosii about the nature of both the Drive and Light. Due to the unexpected discovery Command has dropped the story of the classified BSD's location and the real reason for our expedition. We're waiting for another opportunity like this while hopefully keeping it out of our UTSM """Escort's""" awareness.
