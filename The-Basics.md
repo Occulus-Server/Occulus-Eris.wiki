@@ -21,9 +21,11 @@ In short, welcome to the future, it’s bright. It’s intimidating and even in 
 ## The Northern Light's Departments
 
 ### The Northern Light's Command Council:
- Made up of a charter composed of several independent and contractor-assigned staff that legally own the Northern Light, they are the the few aware of it's origin(or lack of) and the true goal of why it was """sold""" to them by Nanotrasen. To discover it's strange anomalous properties while out in Null Space - unexplored portions of the galaxy that are under no government's authority. While all joint owners of the vessel, each department head has the authority to severe theirs from this agreement with hopefully good reason. This does mean however they are no longer considered part of the Northern Light's crew.
+Also known as 'The Board', made up of a charter composed of several independent and contractor-assigned staff that legally own the Northern Light, they are the the few aware of it's origin(or lack of) and the true goal of why it was """sold""" to them by Nanotrasen. To discover it's strange anomalous properties while out in Null Space - unexplored portions of the galaxy that are under no government's authority. While all joint owners of the vessel, each department head has the authority to severe theirs from this agreement with hopefully good reason. This does mean however they are no longer considered part of the Northern Light's crew.
 
 It's also worth mentioning Independent Officers(I.E. Captains.) are not allowed to back out of the joint ownership unless in extreme circumstances such as widescale mutiny. After all, how do you back out of your own property?
+
+They have their own bit apparent in [[The Ship and its Company]]
 
 ### Cobalt Aegis: 
 Cobalt Aegis is a roughly century or so old company that’s recently been subcontracted by The Northern Light to oversee the ship and crew's safety out in lawless space. Cobalt Aegis was founded by a small clique of comrades who made their own careers in ‘private security’. In the small time Aegis has been founded, it’s seen its share in high risk contracts such as cargo transport, hostage negotiation and recovery, hostile combat zone and environment rescue and private home security. It’s current net worth is around 40b credits while it’s stocks go for about 500c a share.
