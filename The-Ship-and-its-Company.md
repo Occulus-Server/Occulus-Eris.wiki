@@ -30,7 +30,7 @@ The ship is classed as a civilian vehicle with Research & Development and Mining
 
 Where as all the other departments work together with their own goals, Orion Venture is the front and face of the CEV Northern Light, to wash away all that may happen within.
 
-## The Board of Directors
+### The Board of Directors
 
 The Board of Directors, as it's affectionately known, are the primary shareholders of Orion Venture, those individuals who hold important Head of Staff positions aboard the vessel and hold decisions over the handling of the vessel. These, more often than not, are the high-ranking individuals of the other corporations and organizations at play within the light: Cobalt Aegis Commanders, Einstein Engineering Chief Engineers, Trade Union Merchants, NanoTrasen Officials and Mekhane Chaplains. Representatives who may wish to see the investment of their companies come through, rich kids who have been put in position to supplement their resumes through nepotism, hard-earned individuals who wish to see this vessel be properly taken care of -- all manners of individuals may hold a position of Director and shareholder on the Board, provided you have both social and monetary capital to back up your position. Not all are made equal, however, and some Directors may have the pretention of them being more powerful than the other ones. It is a highly politicized environment, rife with agendas and corporate strife.
 
