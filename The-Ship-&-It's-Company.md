@@ -17,6 +17,23 @@ Eventually the media had gotten a hold of this story from anonymous tips within 
 
 Nanotrasen, unwilling to let such a discovery go resorted to a sleezy, yet mostly legal option - selling the vessel. Officially out of Nanotrasen's salvage rights, the Northern Light is a null space exploration vessel joint owned by several contracting companies and investors. Too far out of Solgov's reach - for now.
 ***
+### Orion Venture
+
+Officially, the CEV Northern Light operates independently under the official moniker of Orion Venture, S.A although no record of any kind of office belonging to this company exists within UTS territory, it's supposed home of record; it nonetheless acts like any other kind of corporate entity, with shareholders and employees under it's name. It is reported they employ the services of NanoTrasen, Cobalt Aegis Security, Einstein Engineering and has a partnership with the Trade Union. 
+
+In reality, a variety of subsidiaries mantain offices in UTS, the ICC and even within some Skrell territories that are minimally staffed but would hold the official records and all sorts of bureaucratic paperwork to mantain the legitimacy of Orion Venture, S.A alongside it's employed lawyers.
+
+Orion Venture, S.A reportedly has a fleet of ships to conduct it's "explorative and research efforts" within the vast expanse beyond the frontiers of known space.
+In reality, many of such ships classed as under employment of Orion are merely independent contractors that also work for NanoTrasen, exploiting a loophole in the laws regarding exploration vessels, allowing them to not have homeports listed, or have a variety of homeports listed, with the rest being mere cheap, efficient cargo haulers or the space equivalent of sailboats that see themselves being used once a year. None of the documents ever go into detail about each vessel, especially not the Northern Light itself, to throw any would be investigators on a wild chase.
+
+The ship is classed as a civilian vehicle with Research & Development and Mining licences and certificates attributed to NanoTrasen and the Trade Union respectively, and operated independently of a fleet or caravan until recently, in which it is escorted by a "freelance contractor" operating a pirate-patrol-class ship IFF.
+
+Where as all the other departments work together with their own goals, Orion Venture is the front and face of the CEV Northern Light, to wash away all that may happen within.
+
+## The Board of Directors
+
+The Board of Directors, as it's affectionately known, are the primary shareholders of Orion Venture, those individuals who hold important Head of Staff positions aboard the vessel and hold decisions over the handling of the vessel. These, more often than not, are the high-ranking individuals of the other corporations and organizations at play within the light: Cobalt Aegis Commanders, Einstein Engineering Chief Engineers, Trade Union Merchants, NanoTrasen Officials and Mekhane Chaplains. Representatives who may wish to see the investment of their companies come through, rich kids who have been put in position to supplement their resumes through nepotism, hard-earned individuals who wish to see this vessel be properly taken care of -- all manners of individuals may hold a position of Director and shareholder on the Board, provided you have both social and monetary capital to back up your position. Not all are made equal, however, and some Directors may have the pretention of them being more powerful than the other ones. It is a highly politicized environment, rife with agendas and corporate strife.
+
 
 ### What Command characters know about this expedition:
  It's a front. While the prospect of discovery rights outside of the Orion arm are their own reward, the entire journey is funded and reported back to Nanotrasen itself off the record. This is information that while secret, has slowly leaked out over the months. The real intent of the expedition is to both find the vessel's bluespace drive, and find the root cause of the vessel's anomalous properties.
