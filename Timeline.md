@@ -49,7 +49,4 @@ The history of the Galaxy is far to extensive and complex to all be properly rec
 * **1/7/2419 AD -** The Northern Light Crashes onto Virgo Prime.
 * **8/5/2419 AD -** The Northern Light is sold as it's own private exploration vessel with millions invested by wealthy citizens or company's.
 * **12/19/2419 AD -** The Northern Light's Maiden Voyage.
-
-### ???
-* **2660 AD? -** The Theocracy of Mekhane retakes an unnamed planet from Solgov with a drone swarm and two thousand crusaders. Evacuees flee to the past via unknown means to warn the modern day with the Viridian Light's help.
  
